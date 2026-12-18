@@ -165,6 +165,19 @@ if style == "rin":
     n = sum(len(l) for sc in d.get("scenes", []) for l in sc.get("lines", []))
     if not 2700 <= n <= 3900:
         sys.exit(f"凛の回は1本10分程度にします。読み上げが {n} 字です（3,000〜3,600字を目安に、2,700〜3,900字に収めてください）")
+    # 冒頭の順番（2026-12-18 オーナー指示）: 1場面目 = 自己紹介 → 記事の表題、2場面目 = すぐに結論
+    s1 = "".join(d["scenes"][0].get("lines", []))
+    if "りんです" not in s1 and "凛です" not in s1:
+        sys.exit("1場面目で凛が名乗ってください（「りんです」）")
+    if len(d["scenes"]) < 2 or "結論" not in d["scenes"][1].get("heading", ""):
+        sys.exit("2場面目は結論の場面にしてください（heading に「結論」を入れ、記事の答えを先に言う）")
+    # 表情と身ぶり: 場面ごとの "pose" を半分以上の場面に付ける
+    have = set(json.load(open("assets_video/poses_rin_cut/poses.json", encoding="utf-8"))["poses"])
+    bad = [sc.get("pose") for sc in d["scenes"] if sc.get("pose") and sc.get("pose") not in have]
+    if bad:
+        sys.exit(f"凛に無いポーズです: {bad}（使えるもの: {sorted(have - {'base'})}）")
+    if sum(1 for sc in d["scenes"][1:] if sc.get("pose")) < (len(d["scenes"]) - 1) / 2:
+        sys.exit("凛の表情・身ぶり（場面の \"pose\"）を、2場面目以降の半分以上の場面に付けてください")
     style = "talking"
 uses_voice = style in ("presentation", "talking") and "voice" in d
 for k in ("title", "source_url", "voice" if uses_voice or style == "presentation" else "speaker",
@@ -230,7 +243,13 @@ PY
   case "$STYLE" in
     presentation) python3 build_presentation.py script.json -o out/ ;;
     talking)      python3 build_talking.py script.json -o out/ ;;
-    rin)          python3 build_talking.py script.json -o out/ \
+    rin)          # 凛の表情（ポーズの切り替え）と体の動きは必ず付ける。絵や設定が欠けていたら書き出さない
+                  for f in smile.png layout.json poses.json room_clean.png; do
+                    [ -f "assets_video/poses_rin_cut/$f" ] || die "凛の絵・設定がありません: assets_video/poses_rin_cut/$f"
+                  done
+                  python3 -c "import json,sys; sys.exit(0 if json.load(open('assets_video/poses_rin_cut/layout.json')).get('motion') else 1)" \
+                    || die "凛の体の動き（layout.json の motion）がありません"
+                  python3 build_talking.py script.json -o out/ \
                     --presenter assets_video/poses_rin_cut/smile.png \
                     --layout assets_video/poses_rin_cut/layout.json \
                     --poses assets_video/poses_rin_cut/poses.json \

@@ -202,6 +202,16 @@ def pose_timeline(scenes: list[dict], scene_spans: list[tuple[float, float]],
         if k == last and starts:
             put(starts[-1], b + 5.0, pick("bye"))
             rest = rest[:-1]
+        # 台本の場面に "pose"（表情・身ぶり。例: idea・caution・think・smile・surprise）があれば、
+        # 2文目の頭（1文だけの場面は1文目の終わりごろ）でそのポーズを見せる（2026-12-18 凛の回で追加）
+        want = scene.get("pose")
+        if want in have and k not in (0, last):
+            # 台本で選んだ表情は、自動の身ぶり（スライドを示すなど）より優先する
+            t0 = rest[0] if rest else first + 0.2
+            put(t0 + 0.1, min(b, t0 + rng.uniform(2.2, 3.0)), want)
+            recent.append(want)
+            if rest:
+                rest = rest[1:]
         # 話の途中の身ぶり: 2文目以降の文の頭で、約半分の確率で
         for t in rest:
             if rng.random() < 0.5:
