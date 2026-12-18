@@ -230,7 +230,7 @@ PY
                     --presenter assets_video/poses_rin_cut/smile.png \
                     --layout assets_video/poses_rin_cut/layout.json \
                     --poses assets_video/poses_rin_cut/poses.json \
-                    --room assets_video/poses_rin_cut/room_clean.png ;;
+                    --room assets_video/poses_rin_cut/room_clean.png --no-fallback ;;
     slides)       python3 build_video.py script.json -o out/ ;;
     *)            die "未知の STYLE です: $STYLE" ;;
   esac
