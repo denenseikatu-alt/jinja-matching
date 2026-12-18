@@ -161,6 +161,10 @@ if style == "rin":
     # 凛の回は talking と同じ台本の形。声は Gemini の Leda に決まっている（2026-12-18 オーナー指示）
     if d.get("voice", {}).get("name") != "Leda":
         sys.exit('凛の回は voice.name を "Leda" にしてください')
+    # 1本10分程度（2026-12-18 オーナー指示）。読み上げ1,000字で約3分なので 3,000〜3,600字を目安に、2,700〜3,900字は通す
+    n = sum(len(l) for sc in d.get("scenes", []) for l in sc.get("lines", []))
+    if not 2700 <= n <= 3900:
+        sys.exit(f"凛の回は1本10分程度にします。読み上げが {n} 字です（3,000〜3,600字を目安に、2,700〜3,900字に収めてください）")
     style = "talking"
 uses_voice = style in ("presentation", "talking") and "voice" in d
 for k in ("title", "source_url", "voice" if uses_voice or style == "presentation" else "speaker",
