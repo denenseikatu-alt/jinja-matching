@@ -98,8 +98,11 @@ def main() -> None:
     tpath.write_text(json.dumps(talk, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 1. 記事動画と同じ書き出し（語り手・ポーズ・口の動き・字幕）。声だけの動画ができる
-    r = subprocess.run([sys.executable, str(REPO / "build_talking.py"), str(tpath), "-o", str(out / "talk")],
-                       cwd=REPO)
+    # 声は Leda だけ。Gemini が使えないときに VOICEVOX へ切り替えない（2026-12-18 オーナー指示）
+    r = subprocess.run([sys.executable, str(REPO / "build_talking.py"), str(tpath), "-o", str(out / "talk"),
+                        "--no-fallback"], cwd=REPO)
+    if r.returncode == 75:
+        sys.exit(75)
     if r.returncode:
         sys.exit("語り手の動画の書き出しに失敗しました")
     talk_mp4 = out / "talk" / "video.mp4"

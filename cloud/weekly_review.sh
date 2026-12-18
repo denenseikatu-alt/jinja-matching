@@ -55,8 +55,9 @@ for i, s in enumerate(d["scenes"], 1):
         if len(line) > 60:
             sys.exit(f"60文字を超える文があります（scene {i}）: {line}")
         total += len(line)
-if not 4000 <= total <= 4800:
-    sys.exit(f"読み上げの合計が {total} 字です（4,000〜4,800字で10分以上にする）")
+# 2026-12-18 オーナー指示: 長さ（時間）は決めない。上限はGemini Leda の1日の回数（約600字で1回・2モデル×100回・日本時間16時に戻る）に、同じ日の記事動画と合わせて収める上限
+if not total <= 16000:
+    sys.exit(f"読み上げの合計が {total} 字です（Gemini Leda の1日の回数に収めるため 16,000字まで）")
 tail = d["scenes"][-2:]
 if not any("denenseikatu.com" in s.get("heading", "") + "".join(s.get("bullets", [])) for s in tail):
     sys.exit("最後のシーンのスクリーンに denenseikatu.com を出してください")
@@ -66,18 +67,18 @@ if d.get("site_host") != "denenseikatu.com":
     sys.exit("site_host を denenseikatu.com にしてください")
 print(f"台本 OK: {len(d['scenes'])} 場面・読み上げ {total} 字")
 PY
-  python3 build_talking.py review.json -o "$OUT/"
+  python3 build_talking.py review.json -o "$OUT/" --no-fallback
   code=$?
   [ "$code" -eq 75 ] && die "Gemini の回数の上限に達しました（音声は $OUT/audio に残っています。publish をやり直すと続きから作ります）"
   [ "$code" -eq 0 ] || die "動画の書き出しに失敗しました"
-  python3 - "$OUT/video.mp4" <<'PY' || die "尺が10分に届きません。review.json の分量を増やしてください"
+  python3 - "$OUT/video.mp4" <<'PY' || die "尺を読み取れませんでした"
 import subprocess, sys, imageio_ffmpeg
 r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-i", sys.argv[1]], capture_output=True, text=True)
 import re
 h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r.stderr).groups()
 d = int(h) * 3600 + int(m) * 60 + float(s)
 print(f"尺 {int(d // 60)}分{d % 60:04.1f}秒")
-sys.exit(0 if d >= 600 else 1)
+sys.exit(0 if d >= 60 else 1)  # 長さは決めない（2026-12-18）。書き出しが壊れていないかだけ見る
 PY
   python3 check_audio.py "$OUT/video.mp4" || die "音声に雑音が残っているためアップを中止しました"
   python3 cloud/review_source.py /dev/null >/dev/null

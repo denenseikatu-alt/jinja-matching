@@ -55,9 +55,12 @@ prepare() {
 publish() {
   [ -f "$SCRIPT" ] || die "$SCRIPT がありません"
   python3 zatsugaku_state.py check "$SCRIPT" || die "台本の検査に通っていません。直してから publish してください"
-  python3 build_zatsugaku_talking.py "$SCRIPT" -o "$OUT" || die "動画の書き出しに失敗しました"
-  # 長い回は30分以上、短い回（以前の形式）は約3〜5分
-  python3 -c "import json,sys; d=json.load(open('$OUT/meta.json'))['duration']; long=json.load(open('$SCRIPT')).get('format')=='long'; print(f'尺 {d:.1f}秒'); sys.exit(0 if ((1800 <= d <= 4200) if long else (150 <= d <= 330)) else 1)" \
+  python3 build_zatsugaku_talking.py "$SCRIPT" -o "$OUT"
+  code=$?
+  [ "$code" -eq 75 ] && die "Gemini（Leda）の今日の回数の上限に達しました。日本時間16時に戻るので、それ以降に publish をやり直してください"
+  [ "$code" -eq 0 ] || die "動画の書き出しに失敗しました"
+  # 長い回は時間を決めない（2026-12-18。上限は Gemini Leda の回数に収まる字数で決まる）、短い回（以前の形式）は約3〜5分
+  python3 -c "import json,sys; d=json.load(open('$OUT/meta.json'))['duration']; long=json.load(open('$SCRIPT')).get('format')=='long'; print(f'尺 {d:.1f}秒'); sys.exit(0 if ((60 <= d <= 4200) if long else (150 <= d <= 330)) else 1)" \
     || die "尺が想定外です。台本の分量を確認してください"
   # 書き出しのあいだに Mac が上げていないか、送信直前にもう一度確かめる
   python3 zatsugaku_state.py claim --by cloud >/dev/null

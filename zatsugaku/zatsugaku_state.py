@@ -77,8 +77,8 @@ THEMES = list(THEME_SCOPE)
 # 2026-10-17 から、雑学は1日1本・30分以上（オーナー指示 10/16）。体づくりの日とペットの日を交互にする。
 # 1本の中を、テーマごとの章に分ける（体づくりの日は8テーマ、ペットの日は6テーマ）
 LONG_FROM = "2026-10-17"
-LONG_MIN_ITEMS = 96          # 雑学の数（これで約31〜34分）
-LONG_CHARS = (12000, 16000)  # 読み上げの合計字数
+LONG_MIN_ITEMS = 0           # 2026-12-18 オーナー指示: 長さ（時間）は決めない。以前は96個（約31〜34分）
+LONG_CHARS = (0, 16000)      # 読み上げの合計字数。下限なし・上限はGemini Leda の1日の回数（約600字で1回・2モデル×100回・日本時間16時に戻る）に、同じ日の記事動画と合わせて収める上限
 LONG_MIN_PER_CHAPTER = 10
 LONG_BODY_CHAPTERS = 8       # 体づくりの日の章の数
 # 体づくりの日の章は、この中から順に8つずつ回す（2026-10-16 オーナー指示: 食べ物の栄養素と健康効果、
@@ -454,7 +454,7 @@ def check(path: Path, theme: str | None = None) -> None:
         errs.append(f"筋トレの回は今回の部位「{part_word(part)}」に絞り、導入の画面にも出してください")
     if long_mode:
         if not LONG_CHARS[0] <= total <= LONG_CHARS[1]:
-            errs.append(f"読み上げの合計が{total}字です（{LONG_CHARS[0]:,}〜{LONG_CHARS[1]:,}字。30分以上にするため）")
+            errs.append(f"読み上げの合計が{total}字です（{LONG_CHARS[0]:,}〜{LONG_CHARS[1]:,}字まで。Gemini Leda の1日の回数に収めるため）")
     elif not 1100 <= total <= 1450:
         errs.append(f"読み上げの合計が{total}字です（1,150〜1,350字が目安）")
     if not sc.get("youtube", {}).get("title"):
