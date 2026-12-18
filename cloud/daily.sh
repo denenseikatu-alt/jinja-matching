@@ -10,6 +10,7 @@
 #                 GEMINI_API_KEY（台本の voice が gemini のとき）
 #
 # STYLE（既定 talking）:
+#   rin           案内役の凛（全身・画面中央、assets_video/poses_rin_cut）がポーズを切り替えて話す形式（build_talking.py）
 #   talking       アニメ調の語り手がスクリーンの横で口を動かして話す形式（build_talking.py）
 #   presentation  実写風の語り手の6ポーズが各スライドで説明する形式（build_presentation.py）
 #   slides        スライドのみ（build_video.py・VOICEVOX）
@@ -156,6 +157,11 @@ publish() {
 import json, sys
 slug, style = sys.argv[1], sys.argv[2]
 d = json.load(open("script.json", encoding="utf-8"))
+if style == "rin":
+    # 凛の回は talking と同じ台本の形。声は Gemini の Leda に決まっている（2026-12-18 オーナー指示）
+    if d.get("voice", {}).get("name") != "Leda":
+        sys.exit('凛の回は voice.name を "Leda" にしてください')
+    style = "talking"
 uses_voice = style in ("presentation", "talking") and "voice" in d
 for k in ("title", "source_url", "voice" if uses_voice or style == "presentation" else "speaker",
           "scenes", "youtube"):
@@ -220,6 +226,11 @@ PY
   case "$STYLE" in
     presentation) python3 build_presentation.py script.json -o out/ ;;
     talking)      python3 build_talking.py script.json -o out/ ;;
+    rin)          python3 build_talking.py script.json -o out/ \
+                    --presenter assets_video/poses_rin_cut/smile.png \
+                    --layout assets_video/poses_rin_cut/layout.json \
+                    --poses assets_video/poses_rin_cut/poses.json \
+                    --room assets_video/poses_rin_cut/room_clean.png ;;
     slides)       python3 build_video.py script.json -o out/ ;;
     *)            die "未知の STYLE です: $STYLE" ;;
   esac

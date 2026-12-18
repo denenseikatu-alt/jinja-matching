@@ -158,3 +158,14 @@ VOICEVOX が誤読しやすい語は、`lines` の中で読みを開いて書く
 
 記事末尾の免責文（生成AI利用の旨など）は読み上げない。
 `extract_article.py` が除外済み。診断ページへの導線も読み上げない。
+
+
+## 凛の回（2026-12-18 オーナー指示）
+
+毎朝の記事動画は、案内役の**凛**（オーナーのオリジナルキャラクター。全身・画面中央。絵は `assets_video/poses_rin_cut/`）が話す形で作る。
+書き出しは `STYLE=rin bash cloud/daily.sh publish`。
+
+- 声は Gemini の **Leda**（`"voice": {"engine": "gemini", "name": "Leda", "style": "...", "fallback_speaker": 10}`）。見本は `talk/all-sites-tour.json` の voice ブロック。
+- 冒頭のあいさつで「凛です」と名乗る（読みは「りんです」と書き、`caption_replace` で `"りんです": "凛です"` を入れて字幕を漢字に戻す）。
+- 一人称は「わたし」。やわらかい丁寧語で、記事の内容を案内する役。運営者 hiro の体験を自分の体験として語らない。
+- youtube.description の冒頭近くに「案内役の凛が、田園生活の記事を紹介します。」の一文を入れる。
