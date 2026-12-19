@@ -9,7 +9,7 @@
 set -u
 
 REPO="$HOME/jinja-matching"
-SITE="${DENEN_SITE:-$HOME/Downloads/denenseikatu-site}"
+SITE="${DENEN_SITE:-$HOME/Projects/denenseikatu-site}"
 ENGINE_DIR="${VOICEVOX_DIR:-$HOME/macos-arm64}"
 HOST="${VOICEVOX_HOST:-http://127.0.0.1:50021}"
 LOG_DIR="$REPO/logs"

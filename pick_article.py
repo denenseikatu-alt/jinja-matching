@@ -2,7 +2,7 @@
 """毎日1本ずつ動画にするために、まだ処理していない記事を1つ選ぶ。
 
     # 次の記事を1つ選ぶ（選ぶだけ。記録はしない）
-    python3 pick_article.py --site ~/Downloads/denenseikatu-site
+    python3 pick_article.py --site ~/Projects/denenseikatu-site
 
     # アップロードまで終わったら記録する
     python3 pick_article.py --done <スラッグ> --url <動画URL>
@@ -117,8 +117,8 @@ def youtube_done() -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--site", default="~/Downloads/denenseikatu-site",
-                    help="サイトのローカルコピー (既定: ~/Downloads/denenseikatu-site)")
+    ap.add_argument("--site", default="~/Projects/denenseikatu-site",
+                    help="サイトのローカルコピー (既定: ~/Projects/denenseikatu-site)")
     ap.add_argument("--state", default=str(DEFAULT_STATE), help="進捗の記録先")
     ap.add_argument("--random", action="store_true", help="順番ではなく無作為に選ぶ")
     ap.add_argument("--done", metavar="スラッグ", help="この記事を処理済みとして記録する")

@@ -7,7 +7,7 @@ Mac 上の Claude Code セッションがこの手順を実行する。
 
 - VOICEVOX ENGINE が起動していること（既定 `http://127.0.0.1:50021`）
 - `client_secret.json` と `token.json` が `~/jinja-matching/` にあること
-- サイトのローカルコピーが `~/Downloads/denenseikatu-site` にあること
+- サイトのローカルコピーが `~/Projects/denenseikatu-site` にあること
 - 仮想環境が有効なこと（`source .venv/bin/activate`）
 
 `bash preflight.sh` で1〜2は確認できる。
