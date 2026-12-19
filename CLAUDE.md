@@ -26,6 +26,26 @@
 - オーナーに渡すアドレスやファイルは、渡す前に実際に開けること（404 にならないこと）を確かめる。
 - 動画はオーナーの確認を待たずに公開する（2026-12-18 オーナー指示。以前は「長い動画・新しい種類の動画は、まず限定公開」だった）。
 
+## YouTube の許可が切れたとき（2026-12-19 オーナー指示。オーナーに言われなくても、すぐにこの手順を行う）
+
+`python3 yt_auth.py check` や公開で invalid_grant など認証の失敗が出たら、止まって待たずに、すぐ次を行う。
+鍵の値はどこにも表示しない・コミットしない。
+
+1. `python3 cloud/yt_reauth.py url` で許可のページのアドレスを作る（このセッションで続けて finish するので、セッションを終えない）。
+2. オーナーに SendUserMessage で届け、PushNotification でも知らせる。伝えること:
+   アドレス、「スマホで開く → 田園生活のチャンネルの Google アカウントを選ぶ → 『このアプリは確認されていません』と出たら
+   赤い枠の『田園生活 動画アップロード に移動（安全でないサイト）』→ 項目を全部オンにして『続行』→
+   『このサイトにアクセスできません』のページのアドレス（http://localhost:8765/?state=...&code=...）を丸ごとこのチャットに貼る」。
+   code は数分で切れるので、切れたら url からやり直す。
+3. 待つあいだに、台本づくりと書き出しは先に進めておく（公開だけ止める）。
+4. オーナーが貼ったら `python3 cloud/yt_reauth.py finish '<貼られたURL>'`。できた
+   `/mnt/user-data/outputs/reauth/video_secrets` を device_commit_files で `/Users/hiro/denen-automation/.video_secrets`
+   に書き戻し（force true）、書き戻したら `/mnt/user-data/outputs/reauth/` を消す。`python3 yt_auth.py check` で
+   「認証 OK: 田園生活」を確かめてから、止めていた公開を続ける。
+- Google Auth Platform のアプリは 2026-12-19 時点で「本番環境」（テストに戻さない）。7日で切れる設定ではない。
+- 鍵の置き場所: オーナーの Mac の `/Users/hiro/denen-automation/.video_secrets`（git の対象外）。定期実行は毎回これを
+  device_stage_files で取り込み、cloud/start.sh が ~/.video_env を作る。
+
 ## 守ること
 
 - `client_secret.json`・`token.json`・合言葉・鍵をコミットしない。表示しない。
