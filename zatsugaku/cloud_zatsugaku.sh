@@ -15,7 +15,7 @@
 #
 # 終了コード 3 = 今日は投稿済みか Mac が作成中なので何もしない。
 # 必要な環境変数: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN / GEMINI_API_KEY（cloud/unlock.sh が用意する）
-# 形式: 2026-10-17 から記事動画と同じ形式（語り手・Gemini の Leda の声・雑学の BGM）。build_zatsugaku_talking.py
+# 形式: 記事動画と同じ形式（語り手・雑学の BGM）。声は 2026-12-19 から VOICEVOX の後鬼（以前は Gemini の Leda）。build_zatsugaku_talking.py
 
 set -u
 cd "$(dirname "$0")" || exit 1
@@ -57,7 +57,7 @@ publish() {
   python3 zatsugaku_state.py check "$SCRIPT" || die "台本の検査に通っていません。直してから publish してください"
   python3 build_zatsugaku_talking.py "$SCRIPT" -o "$OUT"
   code=$?
-  [ "$code" -eq 75 ] && die "Gemini（Leda）の今日の回数の上限に達しました。日本時間16時に戻るので、それ以降に publish をやり直してください"
+  [ "$code" -eq 75 ] && die "声の生成が上限で止まりました。時間をおいて publish をやり直してください"
   [ "$code" -eq 0 ] || die "動画の書き出しに失敗しました"
   # 長い回は時間を決めない（2026-12-18。上限は Gemini Leda の回数に収まる字数で決まる）、短い回（以前の形式）は約3〜5分
   python3 -c "import json,sys; d=json.load(open('$OUT/meta.json'))['duration']; long=json.load(open('$SCRIPT')).get('format')=='long'; print(f'尺 {d:.1f}秒'); sys.exit(0 if ((60 <= d <= 4200) if long else (150 <= d <= 330)) else 1)" \

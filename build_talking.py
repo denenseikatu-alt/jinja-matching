@@ -314,6 +314,11 @@ def main() -> None:
     # 声は "voice" で選ぶ。{"engine": "gemini", "name": "Leda", "style": "..."} なら Gemini、
     # 無ければ従来どおり VOICEVOX（speaker）
     voice = script.get("voice", {"engine": "voicevox", "speaker": speaker})
+    if voice.get("engine") == "voicevox":
+        # 2026-12-18 オーナー指示: 声は VOICEVOX の後鬼（人間ver.・27）。voice に speaker があればそれを使い、エンジンを起動しておく
+        if args.speaker is None and "speaker" in voice:
+            speaker = int(voice["speaker"])
+        ensure_voicevox(args.host)
     if voice.get("engine") == "gemini":
         import tts_gemini
         if not tts_gemini.available(voice.get("name", "Leda")):

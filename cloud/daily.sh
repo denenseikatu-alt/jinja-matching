@@ -26,7 +26,8 @@ SITEMAP="${DENEN_SITEMAP:-https://denenseikatu.com/sitemap.xml}"
 PRIVACY="${PRIVACY:-public}"
 TODAY_FILE=".today_slug"
 STYLE="${STYLE:-talking}"
-GEMINI_VOICE="${GEMINI_VOICE:-1}"   # 1 なら Gemini の声を使う前提で準備する（VOICEVOX を起動しない）
+# 2026-12-19: 声を VOICEVOX（後鬼）に戻したため、既定は 0（VOICEVOX を用意する）。Gemini の声で作るときだけ 1
+GEMINI_VOICE="${GEMINI_VOICE:-0}"   # 1 なら Gemini の声を使う前提で準備する（VOICEVOX を起動しない）
 DRY="${DRY:-0}"          # 1 にすると送信せず、投稿済みの確認も飛ばす（試験用）
 
 # 各段階の結果を routine-log ブランチに書き残す（自動実行のセッションの中身は外から
@@ -157,10 +158,18 @@ publish() {
 import json, sys
 slug, style = sys.argv[1], sys.argv[2]
 d = json.load(open("script.json", encoding="utf-8"))
+rin = False
 if style == "rin":
-    # 凛の回は talking と同じ台本の形。声は Gemini の Leda に決まっている（2026-12-18 オーナー指示）
-    if d.get("voice", {}).get("name") != "Leda":
-        sys.exit('凛の回は voice.name を "Leda" にしてください')
+    # 凛の回は talking と同じ台本の形。声は VOICEVOX の後鬼（人間ver.・話者27）に決まっている
+    # （2026-12-19 オーナー指示で Gemini の Leda から変更）
+    v = d.get("voice", {})
+    if v.get("engine") != "voicevox" or int(v.get("speaker", -1)) != 27:
+        sys.exit('凛の回は voice を {"engine": "voicevox", "speaker": 27}（後鬼）にしてください')
+    if "VOICEVOX:後鬼" not in d.get("youtube", {}).get("description", ""):
+        sys.exit("youtube.description に「VOICEVOX:後鬼」のクレジットを入れてください（VOICEVOX の利用規約）")
+    rin = True
+    if not d["youtube"].get("synthetic"):
+        sys.exit("youtube.synthetic を true にしてください（合成音声を申告するため）")
     # 1本10分程度（2026-12-18 オーナー指示）。読み上げ1,000字で約3分なので 3,000〜3,600字を目安に、2,700〜3,900字は通す
     n = sum(len(l) for sc in d.get("scenes", []) for l in sc.get("lines", []))
     if not 2700 <= n <= 3900:
@@ -211,7 +220,7 @@ if style == "talking":
                 sys.exit(f"scene {i} に {k} がありません")
         if len(s.get("bullets", [])) > 5:
             sys.exit(f"scene {i}: bullets は5項目までにしてください（スクリーンに収まらない）")
-if style in ("presentation", "talking") and "voice" in d:
+if style in ("presentation", "talking") and "voice" in d and not rin:
     if d["voice"].get("engine") != "gemini":
         sys.exit('voice は {"engine": "gemini", ...} にしてください')
     if not d["youtube"].get("synthetic"):
@@ -253,7 +262,7 @@ PY
                     --presenter assets_video/poses_rin_cut/smile.png \
                     --layout assets_video/poses_rin_cut/layout.json \
                     --poses assets_video/poses_rin_cut/poses.json \
-                    --room assets_video/poses_rin_cut/room_clean.png --no-fallback ;;
+                    --room assets_video/poses_rin_cut/room_clean.png ;;
     slides)       python3 build_video.py script.json -o out/ ;;
     *)            die "未知の STYLE です: $STYLE" ;;
   esac

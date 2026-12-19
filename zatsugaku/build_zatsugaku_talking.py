@@ -25,8 +25,8 @@ sys.path.insert(0, str(HERE))
 from build_zatsugaku import BGM, BGM_VOLUME, FFMPEG, make_bgm_bed  # noqa: E402
 
 # 記事動画と同じ声（見本 talk/40s-safe-aerobic-talking.json）。style は英語のまま変えない
-VOICE = {"engine": "gemini", "name": "Leda",
-         "style": "Say in a bright, friendly young woman's voice, at a natural, lively conversational pace"}
+# 2026-12-19 オーナー指示: 声は VOICEVOX の後鬼（人間ver.・話者27）。以前は Gemini の Leda
+VOICE = {"engine": "voicevox", "speaker": 27}
 
 
 def flat(caption: str) -> str:
@@ -98,7 +98,7 @@ def main() -> None:
     tpath.write_text(json.dumps(talk, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 1. 記事動画と同じ書き出し（語り手・ポーズ・口の動き・字幕）。声だけの動画ができる
-    # 声は Leda だけ。Gemini が使えないときに VOICEVOX へ切り替えない（2026-12-18 オーナー指示）
+    # 声は VOICEVOX の後鬼（VOICE）。--no-fallback は Gemini の声のときだけ意味がある
     r = subprocess.run([sys.executable, str(REPO / "build_talking.py"), str(tpath), "-o", str(out / "talk"),
                         "--no-fallback"], cwd=REPO)
     if r.returncode == 75:

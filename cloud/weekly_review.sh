@@ -19,7 +19,6 @@ die() { echo "中断: $*"; exit 1; }
 
 prepare() {
   bash cloud/setup.sh --no-engine >/dev/null || die "依存の準備に失敗しました"
-  [ -n "${GEMINI_API_KEY:-}" ] || die "GEMINI_API_KEY がありません"
   python3 yt_auth.py check || die "YouTube の認証に失敗しました"
   python3 cloud/review_source.py review_source.json
   code=$?
@@ -38,8 +37,11 @@ src = json.load(open("review_source.json", encoding="utf-8"))
 for k in ("title", "voice", "scenes", "youtube"):
     if k not in d:
         sys.exit(f"review.json に {k} がありません")
-if d["voice"].get("engine") != "gemini" or not d["youtube"].get("synthetic"):
-    sys.exit('voice は gemini、youtube.synthetic は true にしてください')
+# 2026-12-19 オーナー指示: 声は VOICEVOX の後鬼（人間ver.・話者27）
+if d["voice"].get("engine") != "voicevox" or int(d["voice"].get("speaker", -1)) != 27 or not d["youtube"].get("synthetic"):
+    sys.exit('voice は {"engine": "voicevox", "speaker": 27}（後鬼）、youtube.synthetic は true にしてください')
+if "VOICEVOX:後鬼" not in d["youtube"].get("description", ""):
+    sys.exit("youtube.description に「VOICEVOX:後鬼」のクレジットを入れてください")
 if not d["youtube"].get("title", "").startswith(src["mark"] + "｜"):
     sys.exit(f"youtube.title は「{src['mark']}｜」で始めてください")
 for w in ("育つ", "重い重さ"):
@@ -55,9 +57,9 @@ for i, s in enumerate(d["scenes"], 1):
         if len(line) > 60:
             sys.exit(f"60文字を超える文があります（scene {i}）: {line}")
         total += len(line)
-# 2026-12-18 オーナー指示: 長さ（時間）は決めない。上限はGemini Leda の1日の回数（約600字で1回・2モデル×100回・日本時間16時に戻る）に、同じ日の記事動画と合わせて収める上限
+# 2026-12-18 オーナー指示: 長さ（時間）は決めない。上限は書き出しの時間（動画の長さの約2倍）を実行の上限に収めるため（2026-12-19 声を VOICEVOX 後鬼に変更。以前は Gemini Leda の回数の上限が理由だった）
 if not total <= 16000:
-    sys.exit(f"読み上げの合計が {total} 字です（Gemini Leda の1日の回数に収めるため 16,000字まで）")
+    sys.exit(f"読み上げの合計が {total} 字です（書き出しの時間に収めるため 16,000字まで）")
 tail = d["scenes"][-2:]
 if not any("denenseikatu.com" in s.get("heading", "") + "".join(s.get("bullets", [])) for s in tail):
     sys.exit("最後のシーンのスクリーンに denenseikatu.com を出してください")
@@ -69,7 +71,7 @@ print(f"台本 OK: {len(d['scenes'])} 場面・読み上げ {total} 字")
 PY
   python3 build_talking.py review.json -o "$OUT/" --no-fallback
   code=$?
-  [ "$code" -eq 75 ] && die "Gemini の回数の上限に達しました（音声は $OUT/audio に残っています。publish をやり直すと続きから作ります）"
+  [ "$code" -eq 75 ] && die "声の生成が上限で止まりました（音声は $OUT/audio に残っています。publish をやり直すと続きから作ります）"
   [ "$code" -eq 0 ] || die "動画の書き出しに失敗しました"
   python3 - "$OUT/video.mp4" <<'PY' || die "尺を読み取れませんでした"
 import subprocess, sys, imageio_ffmpeg
