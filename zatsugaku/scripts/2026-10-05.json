@@ -1,0 +1,344 @@
+{
+  "theme": "筋トレ",
+  "title": "9割が知らない 筋トレの雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\n筋トレの雑学",
+          "say": "知って得する、筋トレの雑学。"
+        },
+        {
+          "caption": "全部、研究論文で\n確かめました",
+          "say": "今日の10個は、すべて研究論文や公的資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "ベンチプレス",
+      "image_query_alt": "バーベル",
+      "topic": "高重量の筋トレ中の血圧の実測",
+      "category": "筋トレ",
+      "source": "MacDougall ほか（1985年・応用生理学誌）",
+      "pmid": "3980383",
+      "lines": [
+        {
+          "caption": "高重量で息を止めると\n血圧はどうなる？",
+          "say": "高重量の筋トレで息を止めると、血圧はどこまで上がるのでしょうか。"
+        },
+        {
+          "caption": "5人のボディビルダーの\n血圧を測定",
+          "say": "5人のボディビルダーの血圧を、動脈に通した機器で測った実験があります。"
+        },
+        {
+          "caption": "レッグプレスで\n上が320・下が250",
+          "say": "レッグプレスでは、血圧が平均で上が320、下が250まで上がりました。"
+        },
+        {
+          "caption": "1人は上が480\n下が350まで上昇",
+          "say": "中には、上が480、下が350まで上がった人もいました。"
+        }
+      ],
+      "image": "undou_bench_press_woman.png",
+      "image_page": "https://www.irasutoya.com/2018/10/blog-post_8.html"
+    },
+    {
+      "image_query": "腕立て伏せ",
+      "image_query_alt": "消防士",
+      "topic": "腕立て伏せの回数と心血管疾患リスク",
+      "category": "筋トレ",
+      "source": "Yang ほか（2019年・米国医師会雑誌 ネットワークオープン版）",
+      "pmid": "30768197",
+      "lines": [
+        {
+          "caption": "腕立て伏せの回数で\n分かること",
+          "say": "腕立て伏せの回数で、将来の心臓病のリスクが分かるかもしれません。"
+        },
+        {
+          "caption": "消防士1104人を\n10年間追跡",
+          "say": "1104人の消防士を、10年間追いかけた研究があります。"
+        },
+        {
+          "caption": "40回以上できた人は\nリスクが大幅に低下",
+          "say": "40回以上できた人は、10回未満の人より心臓病のリスクが大幅に低かったのです。"
+        },
+        {
+          "caption": "リスクは\n96%も低かった",
+          "say": "心臓病になるリスクが、96%も低くなっていました。"
+        }
+      ],
+      "image": "undou_kabetatefuse_old.png",
+      "image_page": "https://www.irasutoya.com/2017/04/blog-post_848.html"
+    },
+    {
+      "image_query": "ダンベル",
+      "image_query_alt": "二の腕",
+      "topic": "片側だけの筋トレで反対側も強くなる交差教育効果",
+      "category": "筋トレ",
+      "source": "Munn ほか（2004年・応用生理学誌）",
+      "pmid": "15075311",
+      "lines": [
+        {
+          "caption": "右だけ筋トレすると\n左も強くなる？",
+          "say": "右手だけ筋トレすると、反対の左手まで強くなるのでしょうか。"
+        },
+        {
+          "caption": "片側だけの筋トレの\n研究をまとめた分析",
+          "say": "片側だけの筋トレを調べた研究をまとめた分析があります。"
+        },
+        {
+          "caption": "反対側の筋力も\n平均7.8%増加",
+          "say": "すると、反対側の筋力も平均で7.8パーセント増えていました。"
+        },
+        {
+          "caption": "鍛えた側の効果の\n約35%に相当",
+          "say": "これは、鍛えた側の効果の、およそ35パーセントに相当します。"
+        }
+      ],
+      "image": "undou_kettlebell_dumbbell.png",
+      "image_page": "https://www.irasutoya.com/2019/08/blog-post_49.html"
+    },
+    {
+      "image_query": "ダンベル 女性",
+      "image_query_alt": "リハビリ",
+      "topic": "乳がん治療後の筋トレとリンパ浮腫",
+      "category": "筋トレ",
+      "source": "Schmitz ほか（2010年・米国医師会雑誌）",
+      "pmid": "21148134",
+      "lines": [
+        {
+          "caption": "筋トレで\nリンパ浮腫は悪化する？",
+          "say": "乳がんの治療後に筋トレをすると、リンパ浮腫が悪化するのでしょうか。"
+        },
+        {
+          "caption": "リンパ浮腫のリスクが\nある154人で実験",
+          "say": "リンパ浮腫のリスクがある154人を対象にした実験があります。"
+        },
+        {
+          "caption": "負荷を上げる筋トレで\nリンパ浮腫が少なかった",
+          "say": "ゆっくり負荷を上げる筋トレを続けた人ほど、リンパ浮腫が少なかったのです。"
+        },
+        {
+          "caption": "リンパ節5個以上で\n差がより大きい",
+          "say": "特に、リンパ節を5個以上取った人ほど、差が大きくなっていました。"
+        }
+      ],
+      "image": "dumbbell_woman.png",
+      "image_page": "https://www.irasutoya.com/2014/02/blog-post_9171.html"
+    },
+    {
+      "image_query": "ストレッチ 女性",
+      "image_query_alt": "ダンベル 女性",
+      "topic": "月経周期の時期と筋トレのパフォーマンス",
+      "category": "筋トレ",
+      "source": "McNulty ほか（2020年・スポーツ医学誌）",
+      "pmid": "32661839",
+      "lines": [
+        {
+          "caption": "月経周期で\n筋トレの力は変わる？",
+          "say": "月経周期によって、筋トレで出せる力は変わるのでしょうか。"
+        },
+        {
+          "caption": "73研究・954人分の\nデータを分析",
+          "say": "73の研究、954人分のデータをまとめた分析があります。"
+        },
+        {
+          "caption": "卵胞期の前半は\nわずかに下がる可能性",
+          "say": "卵胞期の前半だけ、運動の成績がわずかに下がる可能性がありました。"
+        },
+        {
+          "caption": "差はわずかで\n個人差が大きい",
+          "say": "ただ、差はごくわずかで、個人差のほうが大きいとされています。"
+        }
+      ],
+      "image": "undou_katamawashi_woman.png",
+      "image_page": "https://www.irasutoya.com/2018/11/blog-post_1.html"
+    },
+    {
+      "image_query": "腕立て伏せ",
+      "image_query_alt": "ベンチプレス",
+      "topic": "自重の腕立て伏せとベンチプレスの効果比較",
+      "category": "筋トレ",
+      "source": "Kikuchi・Nakazato（2017年・運動科学フィットネス誌）",
+      "pmid": "29541130",
+      "lines": [
+        {
+          "caption": "器具がないと\n筋トレの効果は落ちる？",
+          "say": "器具がないと、筋トレの効果は落ちるのでしょうか。"
+        },
+        {
+          "caption": "18人の男性で\n腕立て伏せとベンチプレス",
+          "say": "18人の男性で、腕立て伏せとベンチプレスの効果を比べた実験があります。"
+        },
+        {
+          "caption": "8週間後、大胸筋の\n厚みは同じくらい増加",
+          "say": "8週間後、大胸筋の厚みはどちらも同じくらい増えていました。"
+        },
+        {
+          "caption": "負荷をそろえれば\n器具なしでも発達する",
+          "say": "負荷をそろえれば、器具がなくても筋肉は発達するようです。"
+        }
+      ],
+      "image": "undou_kabetatefuse.png",
+      "image_page": "https://www.irasutoya.com/2017/04/blog-post_299.html"
+    },
+    {
+      "image_query": "体操 高齢者",
+      "image_query_alt": "転倒",
+      "topic": "高齢者の転倒予防とバランス運動・筋トレの組み合わせ",
+      "category": "筋トレ",
+      "source": "Sherrington ほか（2020年・英国スポーツ医学誌、コクラン・レビュー）",
+      "pmid": "31792067",
+      "lines": [
+        {
+          "caption": "高齢者の転倒は\n運動で防げる？",
+          "say": "高齢者の転倒は、運動によって防げるのでしょうか。"
+        },
+        {
+          "caption": "1万3000人分\n59研究の分析",
+          "say": "1万3000人分、59の研究をまとめた分析があります。"
+        },
+        {
+          "caption": "バランス運動+筋トレで\n転倒が34%減少",
+          "say": "バランス運動と筋トレを組み合わせると、転倒が34パーセント減りました。"
+        },
+        {
+          "caption": "筋トレだけの効果は\nはっきりしない",
+          "say": "一方、筋トレだけの効果は、はっきりしていませんでした。"
+        }
+      ],
+      "image": "jiko_manhole_bike.png",
+      "image_page": "https://www.irasutoya.com/2019/04/blog-post_0.html"
+    },
+    {
+      "image_query": "血糖値測定",
+      "image_query_alt": "ダンベル",
+      "topic": "筋トレと有酸素運動、血糖の数値への効果",
+      "category": "筋トレ",
+      "source": "Church ほか（2010年・米国医師会雑誌）",
+      "pmid": "21098771",
+      "lines": [
+        {
+          "caption": "筋トレだけで\n血糖値は改善する？",
+          "say": "筋トレをするだけで、血糖の数値は改善するのでしょうか。"
+        },
+        {
+          "caption": "2型糖尿病の262人を\n4グループに分けた実験",
+          "say": "2型糖尿病の262人を、4グループに分けた実験があります。"
+        },
+        {
+          "caption": "筋トレのみ・有酸素のみでは\nはっきり改善しなかった",
+          "say": "筋トレか有酸素運動だけでは、血糖の数値ははっきり改善しませんでした。"
+        },
+        {
+          "caption": "両方を組み合わせた\n場合だけ改善",
+          "say": "両方を組み合わせた場合だけ、はっきりと改善していました。"
+        }
+      ],
+      "image": "kettouchi_kensa.png",
+      "image_page": "https://www.irasutoya.com/2015/02/blog-post_25.html"
+    },
+    {
+      "image_query": "プロテイン",
+      "image_query_alt": "筋トレ 男性",
+      "topic": "筋トレ後のホルモン急上昇と筋肥大の関係",
+      "category": "筋トレ",
+      "source": "West ほか（2009年・生理学誌）",
+      "pmid": "19736298",
+      "lines": [
+        {
+          "caption": "筋トレ直後の\nホルモン急上昇は効果ある？",
+          "say": "筋トレ直後のホルモン急上昇は、筋肉を増やす助けになるのでしょうか。"
+        },
+        {
+          "caption": "若い男性で\nホルモンの変化を測定",
+          "say": "若い男性で、筋トレ前後のホルモンの変化を測った実験があります。"
+        },
+        {
+          "caption": "テストステロンなどは\n確かに上昇していた",
+          "say": "テストステロンや成長ホルモンは、確かに上昇していました。"
+        },
+        {
+          "caption": "筋肉のタンパク質合成は\n増えていなかった",
+          "say": "ところが、筋肉のタンパク質が作られる量は増えていなかったのです。"
+        }
+      ],
+      "image": "food_hijousyoku_yellow.png",
+      "image_page": "https://www.irasutoya.com/2019/07/blog-post_281.html"
+    },
+    {
+      "image_query": "縄跳び 子供",
+      "image_query_alt": "筋トレ 子供",
+      "topic": "子どもの筋トレと身長の伸びに関する思い込み",
+      "category": "筋トレ",
+      "source": "Malina（2006年・臨床スポーツ医学誌）",
+      "pmid": "17119361",
+      "lines": [
+        {
+          "caption": "筋トレで\n身長が伸びなくなる？",
+          "say": "筋トレで子どもの身長が伸びなくなる、と言われることがあります。"
+        },
+        {
+          "caption": "思春期前後の\n青少年22件の報告",
+          "say": "思春期前後の青少年を調べた22件の報告をまとめた分析があります。"
+        },
+        {
+          "caption": "指導のある筋トレは\n身長・体重に影響なし",
+          "say": "指導のもとで行う筋トレは、身長や体重に影響しませんでした。"
+        },
+        {
+          "caption": "筋トレが原因の\n悪影響の証拠はない",
+          "say": "筋トレが原因で成長に悪い影響が出るという証拠はありません。"
+        }
+      ],
+      "image": "kids_oonawatobi_hairenai.png",
+      "image_page": "https://www.irasutoya.com/2019/06/blog-post_51.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らない筋トレの雑学10選【全部、論文で確認済み】",
+    "description": "今日の雑学は「筋トレ」。全部、論文や公的資料で確かめた話です。",
+    "tags": [
+      "雑学",
+      "筋トレ",
+      "筋肥大",
+      "腕立て伏せ",
+      "高齢者",
+      "転倒予防",
+      "豆知識",
+      "論文"
+    ],
+    "sources": [
+      "MacDougall JD ほか. 応用生理学誌 1985;58:785-90 https://europepmc.org/article/MED/3980383",
+      "Yang J ほか. 米国医師会雑誌 ネットワークオープン版 2019;2:e188341 https://europepmc.org/article/MED/30768197",
+      "Munn J ほか. 応用生理学誌 2004;96:1861-6 https://europepmc.org/article/MED/15075311",
+      "Schmitz KH ほか. 米国医師会雑誌 2010;304:2699-705 https://europepmc.org/article/MED/21148134",
+      "McNulty KL ほか. スポーツ医学誌 2020;50:1813-27 https://europepmc.org/article/MED/32661839",
+      "Kikuchi N, Nakazato K. 運動科学フィットネス誌 2017;15:37-42 https://europepmc.org/article/MED/29541130",
+      "Sherrington C ほか. 英国スポーツ医学誌 2020;54:885-91 https://europepmc.org/article/MED/31792067",
+      "Church TS ほか. 米国医師会雑誌 2010;304:2253-62 https://europepmc.org/article/MED/21098771",
+      "West DW ほか. 生理学誌 2009;587:5239-47 https://europepmc.org/article/MED/19736298",
+      "Malina RM. 臨床スポーツ医学誌 2006;16:478-87 https://europepmc.org/article/MED/17119361"
+    ]
+  }
+}

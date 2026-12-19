@@ -1,0 +1,343 @@
+{
+  "theme": "人生",
+  "title": "9割が知らない 人生の雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\n人生の雑学",
+          "say": "知って得する、人生の雑学。"
+        },
+        {
+          "caption": "全部、研究論文や\n公的資料で確認済み",
+          "say": "今日の10個は、すべて研究論文や公的な資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "イライラ 女性",
+      "image_query_alt": "ストレス 女性",
+      "topic": "日常のいらだち事と心身の不調の関係",
+      "category": "人生",
+      "source": "Kanner ほか（1981年・行動医学誌）",
+      "pmid": "7288876",
+      "lines": [
+        {
+          "caption": "人生の一大事より\nイライラの方が負担?",
+          "say": "結婚や離婚のような大きな出来事より、日々の小さなイライラの方が負担になることがあります。"
+        },
+        {
+          "caption": "中年の人たちを\n10か月間調査",
+          "say": "中年の人たちを、10か月間、毎月調べた研究があります。"
+        },
+        {
+          "caption": "いらだちの方が\n心の不調と関係した",
+          "say": "すると、日々のいらだちの方が、大きな出来事よりも、その後の心の不調と関係していました。"
+        },
+        {
+          "caption": "大きな出来事を除いても\n関係は残った",
+          "say": "大きな出来事の影響を取り除いても、いらだちと不調の関係は残っていました。"
+        }
+      ],
+      "image": "pose_shitauchi_woman.png",
+      "image_page": "https://www.irasutoya.com/2016/06/blog-post_140.html"
+    },
+    {
+      "image_query": "後悔 男性",
+      "image_query_alt": "勉強 後悔",
+      "topic": "人生の後悔の領域ランキング",
+      "category": "人生",
+      "source": "Roese・Summerville（2005年・人格社会心理学会誌）",
+      "pmid": "16055646",
+      "lines": [
+        {
+          "caption": "人生最大の後悔は\n何だと思いますか?",
+          "say": "人生で最も後悔することは、何だと思いますか。"
+        },
+        {
+          "caption": "11件の調査を\nまとめた分析",
+          "say": "11件の後悔ランキング調査をまとめた分析があります。"
+        },
+        {
+          "caption": "1位は「教育」\n2位は「キャリア」",
+          "say": "1位は教育、2位はキャリア、3位は恋愛という順でした。"
+        },
+        {
+          "caption": "やり直せそうな事ほど\n後悔が大きい",
+          "say": "まだやり直せそうだと感じる事ほど、後悔が大きくなっていました。"
+        }
+      ],
+      "image": "hansei_koukai_man.png",
+      "image_page": "https://www.irasutoya.com/2014/10/blog-post_41.html"
+    },
+    {
+      "image_query": "失業 男性",
+      "image_query_alt": "履歴書",
+      "topic": "失業体験後の人生満足度の変化",
+      "category": "人生",
+      "source": "Lucas ほか（2004年・心理科学誌）",
+      "pmid": "14717825",
+      "lines": [
+        {
+          "caption": "失業の影響は\n再就職で消える?",
+          "say": "失業の影響は、再就職すれば消えるものでしょうか。"
+        },
+        {
+          "caption": "ドイツで2万4千人を\n15年間追跡",
+          "say": "ドイツで、2万4千人以上を、15年間追いかけた研究があります。"
+        },
+        {
+          "caption": "再就職後も\n満足度は元に戻らない",
+          "say": "再就職した後も、満足度は、以前の高さまで戻りませんでした。"
+        },
+        {
+          "caption": "2回目の失業も\n同じくらいこたえた",
+          "say": "過去に失業を経験した人でも、2回目の失業は同じくらいこたえていました。"
+        }
+      ],
+      "image": "job_shitsugyou_man.png",
+      "image_page": "https://www.irasutoya.com/2017/07/blog-post_311.html"
+    },
+    {
+      "image_query": "お年寄り 友人",
+      "image_query_alt": "青年 友人",
+      "topic": "終わりの意識と社会的パートナー選択の変化",
+      "category": "人生",
+      "source": "Fredrickson・Carstensen（1990年・心理学と老化誌）",
+      "pmid": "2242238",
+      "lines": [
+        {
+          "caption": "「終わり」を意識すると\n人付き合いが変わる?",
+          "say": "人生の終わりを意識すると、人付き合いの選び方が変わります。"
+        },
+        {
+          "caption": "11歳から92歳\n380人の実験",
+          "say": "11歳から92歳までの、380人を対象にした実験があります。"
+        },
+        {
+          "caption": "普段、高齢者は\n知った相手を選ぶ",
+          "say": "普段、高齢者は、よく知った相手を選ぶ傾向がありました。"
+        },
+        {
+          "caption": "終わりを意識すると\n若者も同じ選び方に",
+          "say": "ところが、別れが近いと意識させると、若い人も同じ選び方になりました。"
+        }
+      ],
+      "image": "sodaigomi_komaru_couple_old.png",
+      "image_page": "https://www.irasutoya.com/2019/03/blog-post_4.html"
+    },
+    {
+      "image_query": "貯金箱",
+      "image_query_alt": "銀行 窓口",
+      "topic": "将来の自分への親近感と資産形成",
+      "category": "人生",
+      "source": "Hershfield ほか（2009年・マーケティング・リサーチ学会誌）",
+      "pmid": "19774230",
+      "lines": [
+        {
+          "caption": "将来の自分を\n身近に感じますか?",
+          "say": "将来の自分を、今の自分と近く感じるかどうかを調べた研究があります。"
+        },
+        {
+          "caption": "3つの実験で\n確かめると",
+          "say": "3つの実験で確かめると、"
+        },
+        {
+          "caption": "将来の自分を近く感じる人は\n資産の蓄積が多かった",
+          "say": "将来の自分を近く感じる人ほど、生涯で蓄積した金融資産が多くなっていました。"
+        },
+        {
+          "caption": "年齢や学歴の差を\n除いても見られた",
+          "say": "この関係は、年齢や学歴の差を取り除いても見られました。"
+        }
+      ],
+      "image": "money_chokin_shippai_woman_.png",
+      "image_page": "https://www.irasutoya.com/2017/11/blog-post_318.html"
+    },
+    {
+      "image_query": "考える男性",
+      "image_query_alt": "悩む女性",
+      "topic": "つらい出来事の感情の持続期間の予測誤差",
+      "category": "人生",
+      "source": "Gilbert ほか（1998年・人格社会心理学誌）",
+      "pmid": "9781405",
+      "lines": [
+        {
+          "caption": "つらい出来事の痛みは\nいつまで続く?",
+          "say": "つらい出来事の痛みは、思ったより長く続くのでしょうか。"
+        },
+        {
+          "caption": "失恋や不採用など\n6つの場面で予想",
+          "say": "失恋や、就職試験の不採用など、6つの場面で、感情がどれだけ続くか予想してもらいました。"
+        },
+        {
+          "caption": "心が立ち直る力を\n見落としがちだった",
+          "say": "すると、人は、自分の心が立ち直る力を見落としがちで、"
+        },
+        {
+          "caption": "実際の痛みより長く\n続くと予想した",
+          "say": "実際よりも長く、つらい気持ちが続くと予想していました。"
+        }
+      ],
+      "image": "pose_shinpai_fukidashi_man.png",
+      "image_page": "https://www.irasutoya.com/2018/02/blog-post_84.html"
+    },
+    {
+      "image_query": "車椅子",
+      "image_query_alt": "介護 高齢者",
+      "topic": "健康寿命と平均寿命の差",
+      "category": "人生",
+      "source": "厚生労働省「健康寿命の算定方法の指針」令和4年値",
+      "url": "https://kennet.mhlw.go.jp/information/information/hale/h-01-002.html",
+      "lines": [
+        {
+          "caption": "健康寿命と平均寿命\nどれだけ差がある?",
+          "say": "健康寿命と平均寿命には、どれくらいの差があるのでしょうか。"
+        },
+        {
+          "caption": "2022年の平均寿命は\n男性81.05歳",
+          "say": "2022年の平均寿命は、男性が81.05歳、女性が87.09歳でした。"
+        },
+        {
+          "caption": "日常生活に制限がある\n期間は男性8.49年",
+          "say": "そのうち、日常生活に制限がある期間は、男性が8.49年、"
+        },
+        {
+          "caption": "女性は11.63年\n差は縮まる傾向",
+          "say": "女性は11.63年ありました。この差は、年々、少しずつ縮まる傾向にあります。"
+        }
+      ],
+      "image": "dendou_kurumaisu_oldwoman.png",
+      "image_page": "https://www.irasutoya.com/2020/08/blog-post_234.html"
+    },
+    {
+      "image_query": "立ち直る 人",
+      "image_query_alt": "応援 人",
+      "topic": "つらい経験後の心理的成長の広がり",
+      "category": "人生",
+      "source": "Wu ほか（2019年・感情障害学会誌）",
+      "pmid": "30268956",
+      "lines": [
+        {
+          "caption": "つらい経験のあと\n心は成長する?",
+          "say": "つらい経験をした後、人の心は成長するのでしょうか。"
+        },
+        {
+          "caption": "26件の研究を\nまとめた分析",
+          "say": "26件の研究をまとめた分析があります。"
+        },
+        {
+          "caption": "52.58%が\n心の成長を感じていた",
+          "say": "つらい経験をした人の、52.58パーセントが、心の成長を感じていました。"
+        },
+        {
+          "caption": "研究によって\n10〜77%と幅があった",
+          "say": "ただし研究によって幅が大きく、10パーセントから77.3パーセントまでばらついていました。"
+        }
+      ],
+      "image": "pop_shinsyakaijin_ganbare.png",
+      "image_page": "https://www.irasutoya.com/2023/04/blog-post.html"
+    },
+    {
+      "image_query": "お年寄り 夫婦",
+      "image_query_alt": "高齢者 窓",
+      "topic": "死が近づく時期の人生満足度の急降下",
+      "category": "人生",
+      "source": "Gerstorf ほか（2008年・発達心理学誌）",
+      "pmid": "18605841",
+      "lines": [
+        {
+          "caption": "人生の満足度は\n死の直前どうなる?",
+          "say": "人生への満足度は、死が近づくとどう変わるのでしょうか。"
+        },
+        {
+          "caption": "70〜100歳の\n1637人を追跡",
+          "say": "70歳から100歳の、1637人を追いかけた研究があります。"
+        },
+        {
+          "caption": "死のおよそ4年前から\n下がり方が加速",
+          "say": "死の、およそ4年前を境に、満足度の下がり方が速くなっていました。"
+        },
+        {
+          "caption": "それまでの\n3倍の速さで低下",
+          "say": "それまでの、3倍の速さで、満足度が下がっていたのです。"
+        }
+      ],
+      "image": "travel_old_couple.png",
+      "image_page": "https://www.irasutoya.com/2018/07/blog-post_96.html"
+    },
+    {
+      "image_query": "思い出 アルバム",
+      "image_query_alt": "懐かしむ 女性",
+      "topic": "懐かしむ気持ちと人生の意味・幸福感",
+      "category": "人生",
+      "source": "Routledge ほか（2011年・感情学誌）",
+      "pmid": "26751632",
+      "lines": [
+        {
+          "caption": "懐かしむことは\n後ろ向き?",
+          "say": "昔を懐かしむことは、後ろ向きな行為だと思われがちです。"
+        },
+        {
+          "caption": "6つの実験で\n確かめると",
+          "say": "6つの実験で確かめると、"
+        },
+        {
+          "caption": "懐かしさは人との\nつながりを強めていた",
+          "say": "懐かしさは、人とのつながりの感覚を強めていました。"
+        },
+        {
+          "caption": "つながりが増すと\n生きる張りも増した",
+          "say": "そのつながりの強まりが、生きている張りや幸福感も高めていました。"
+        }
+      ],
+      "image": "sotsugyou_album.png",
+      "image_page": "https://www.irasutoya.com/2016/03/blog-post_92.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らない人生の雑学10選【論文で確認済み】死の4年前から満足度急降下",
+    "description": "人生に関する研究論文と公的資料だけを使った雑学10選です。失業・後悔・懐かしさ・終末期の心理まで、心理学や社会学の研究で確かめました。",
+    "tags": [
+      "雑学",
+      "人生",
+      "心理学",
+      "幸福感",
+      "後悔",
+      "終活",
+      "豆知識"
+    ],
+    "sources": [
+      "Kanner AD ほか. 行動医学誌 1981;4:1-39 https://europepmc.org/article/MED/7288876",
+      "Roese NJ, Summerville A. 人格社会心理学会誌 2005;31:1273-85 https://europepmc.org/article/MED/16055646",
+      "Lucas RE ほか. 心理科学誌 2004;15:8-13 https://europepmc.org/article/MED/14717825",
+      "Fredrickson BL, Carstensen LL. 心理学と老化誌 1990;5:335-47 https://europepmc.org/article/MED/2242238",
+      "Hershfield HE ほか. マーケティング・リサーチ学会誌 2009;46:S23-37 https://europepmc.org/article/MED/19774230",
+      "Gilbert DT ほか. 人格社会心理学誌 1998;75:617-38 https://europepmc.org/article/MED/9781405",
+      "厚生労働省「健康寿命の算定方法の指針」令和4年値 https://kennet.mhlw.go.jp/information/information/hale/h-01-002.html",
+      "Wu X ほか. 感情障害学会誌 2019;243:408-15 https://europepmc.org/article/MED/30268956",
+      "Gerstorf D ほか. 発達心理学誌 2008;44:1148-59 https://europepmc.org/article/MED/18605841",
+      "Routledge C ほか. 感情学誌 2011;11:1388-99 https://europepmc.org/article/MED/26751632"
+    ]
+  }
+}

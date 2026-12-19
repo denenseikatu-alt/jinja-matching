@@ -1,0 +1,329 @@
+{
+  "theme": "筋トレ",
+  "title": "9割が知らない 筋トレの雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\n筋トレの雑学",
+          "say": "知って得する、筋トレの雑学。"
+        },
+        {
+          "caption": "全部、研究論文で\n確かめました",
+          "say": "今日の10個は、すべて研究論文で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "ストレッチ",
+      "image_query_alt": "準備運動",
+      "topic": "筋トレ前の静的ストレッチと筋力低下",
+      "category": "筋トレ",
+      "source": "Simic ほか（2013年・スカンジナビアスポーツ医学誌）",
+      "pmid": "22316148",
+      "lines": [
+        {
+          "caption": "筋トレ前の\nストレッチは逆効果？",
+          "say": "筋トレの前に、ストレッチをしっかりしていませんか。"
+        },
+        {
+          "caption": "104の研究を\nまとめた分析では",
+          "say": "104の研究をまとめた分析では、筋トレ前の静的ストレッチで、最大筋力が下がっていました。"
+        },
+        {
+          "caption": "筋力は平均\n5.4%下がった",
+          "say": "筋力は平均で5.4パーセント下がっていました。"
+        },
+        {
+          "caption": "60秒以上だと\nさらに下がった",
+          "say": "特に60秒以上伸ばすと、下がり方が大きくなっていました。"
+        }
+      ],
+      "image": "undou_stretch_foam_roller.png",
+      "image_page": "https://www.irasutoya.com/2020/11/blog-post_253.html"
+    },
+    {
+      "image_query": "コーヒー",
+      "image_query_alt": "カフェイン",
+      "topic": "カフェインと筋トレのパフォーマンス",
+      "category": "筋トレ",
+      "source": "Grgic（2022年・ニュートリション誌）",
+      "pmid": "35203046",
+      "lines": [
+        {
+          "caption": "筋トレ前の\nコーヒーは効果ある？",
+          "say": "筋トレの前に飲むコーヒーには、意味があるのでしょうか。"
+        },
+        {
+          "caption": "コーヒー1〜2杯分の\nカフェインでも",
+          "say": "コーヒー1杯から2杯分ほどの、少ないカフェインでも効果があるという分析があります。"
+        },
+        {
+          "caption": "挙げる速度が\n上がっていた",
+          "say": "特に、重りを持ち上げる速さが、はっきり上がっていました。"
+        }
+      ],
+      "image": "ai_talk_woman.png",
+      "image_page": "https://www.irasutoya.com/2024/05/ai_0817088791.html"
+    },
+    {
+      "image_query": "カレンダー",
+      "image_query_alt": "ストップウォッチ",
+      "topic": "筋トレの頻度（週2回と週3回）",
+      "category": "筋トレ",
+      "source": "Lasevicius ほか（2019年・ヒューマンキネティクス誌）",
+      "pmid": "31531139",
+      "lines": [
+        {
+          "caption": "週に2回と3回\nどちらがいい？",
+          "say": "筋トレは、週に2回と3回、どちらがいいのでしょうか。"
+        },
+        {
+          "caption": "トレーニング経験者\n36人を10週間比較",
+          "say": "筋トレ経験のある36人を、週2回と週3回のグループに分けて、10週間比べた実験があります。"
+        },
+        {
+          "caption": "筋力も筋肉も\n増え方は同じだった",
+          "say": "1週間の合計量をそろえると、筋力も筋肉の増え方も、はっきりした差はありませんでした。"
+        }
+      ],
+      "image": "calender_schedule_empty.png",
+      "image_page": "https://www.irasutoya.com/2020/12/blog-post_799.html"
+    },
+    {
+      "image_query": "スクワット",
+      "image_query_alt": "バーベル",
+      "topic": "筋トレの種目の順番と筋力の伸び",
+      "category": "筋トレ",
+      "source": "Nunes ほか（2021年・欧州スポーツ科学誌）",
+      "pmid": "32077380",
+      "lines": [
+        {
+          "caption": "どの種目から\n始めるといい？",
+          "say": "筋トレは、どの種目から始めるといいのでしょうか。"
+        },
+        {
+          "caption": "複数の関節を使う種目と\n一つの関節を使う種目",
+          "say": "複数の関節を同時に使う種目と、一つの関節だけを使う種目を比べた分析があります。"
+        },
+        {
+          "caption": "先にやった種目ほど\n筋力が伸びていた",
+          "say": "どちらのタイプも、先に行った種目のほうが、筋力の伸びが大きくなっていました。"
+        },
+        {
+          "caption": "筋肉の大きさには\n差がなかった",
+          "say": "ただし、筋肉の大きさの増え方には、順番による差はありませんでした。"
+        }
+      ],
+      "image": "undou_squat_woman.png",
+      "image_page": "https://www.irasutoya.com/2018/10/blog-post_39.html"
+    },
+    {
+      "image_query": "レッグプレス",
+      "image_query_alt": "トレーニングマシン",
+      "topic": "筋トレの可動域（全部動かすか途中までか）",
+      "category": "筋トレ",
+      "source": "Pallarés ほか（2021年・スカンジナビアスポーツ医学誌）",
+      "pmid": "34170576",
+      "lines": [
+        {
+          "caption": "途中までの動きでも\n十分なの？",
+          "say": "筋トレは、関節を全部動かさなくても、十分なのでしょうか。"
+        },
+        {
+          "caption": "関節を全部動かす方法と\n途中までの方法を比較",
+          "say": "関節を全部動かす方法と、途中までしか動かさない方法を比べた分析があります。"
+        },
+        {
+          "caption": "下半身の筋肉は\n全部動かすほうが増えた",
+          "say": "特に下半身では、全部動かしたほうが、筋肉がより大きくなっていました。"
+        },
+        {
+          "caption": "筋力の伸びも\n全部動かすほうが上",
+          "say": "筋力の伸びも、全部動かす方法のほうが、大きくなっていました。"
+        }
+      ],
+      "image": "sports_ergometer.png",
+      "image_page": "https://www.irasutoya.com/2020/02/blog-post_302.html"
+    },
+    {
+      "image_query": "体重計",
+      "image_query_alt": "キッチンスケール",
+      "topic": "筋トレと安静時に消費するカロリー",
+      "category": "筋トレ",
+      "source": "MacKenzie-Shalders ほか（2020年・スポーツ科学誌）",
+      "pmid": "32397898",
+      "lines": [
+        {
+          "caption": "筋トレで\n基礎代謝は上がる？",
+          "say": "筋トレをすると、じっとしていても消費するカロリーが増えるのでしょうか。"
+        },
+        {
+          "caption": "18の研究を\nまとめた分析",
+          "say": "18の研究をまとめた分析では、筋トレをした人は、安静時のカロリー消費が増えていました。"
+        },
+        {
+          "caption": "1日あたり\n約96kcal増加",
+          "say": "その量は、1日あたり平均で、およそ96キロカロリーでした。"
+        }
+      ],
+      "image": "kenkoushindan03_taijuu_boy.png",
+      "image_page": "https://www.irasutoya.com/2019/02/blog-post_585.html"
+    },
+    {
+      "image_query": "ゴムバンド",
+      "image_query_alt": "加圧トレーニング",
+      "topic": "高齢者の血流制限トレーニング",
+      "category": "筋トレ",
+      "source": "Fabero-Garrido ほか（2022年・臨床医学誌）",
+      "pmid": "36556004",
+      "lines": [
+        {
+          "caption": "軽い重さなのに\n効果が出る方法",
+          "say": "軽い重さなのに、なぜか効果が出るトレーニング方法があります。"
+        },
+        {
+          "caption": "腕や脚を\n軽く締めながら筋トレ",
+          "say": "専用のベルトで腕や脚を軽く締めながら、軽い重さで筋トレをする方法です。"
+        },
+        {
+          "caption": "60歳以上では\n普通の軽い筋トレより有利",
+          "say": "60歳以上を対象にした分析では、普通の軽い筋トレより、筋力や筋肉の増え方が大きくなっていました。"
+        },
+        {
+          "caption": "重い筋トレには\nやや及ばなかった",
+          "say": "ただし、重い重さの筋トレと比べると、筋力の伸びはやや及びませんでした。"
+        }
+      ],
+      "image": "kaatsu_training.png",
+      "image_page": "https://www.irasutoya.com/2014/10/blog-post_690.html"
+    },
+    {
+      "image_query": "体操 お婆さん",
+      "image_query_alt": "ダンベル 女性",
+      "topic": "閉経後の女性の筋トレと骨密度",
+      "category": "筋トレ",
+      "source": "Bocalini ほか（2010年・加齢研究誌）",
+      "pmid": "21188230",
+      "lines": [
+        {
+          "caption": "閉経後は\n骨が弱くなりやすい",
+          "say": "閉経後の女性は、骨が弱くなりやすいと言われています。"
+        },
+        {
+          "caption": "筋トレをしない人は\n半年で骨密度が低下",
+          "say": "筋トレをしなかった人たちは、半年で腰の骨の密度が、平均0.89パーセント減っていました。"
+        },
+        {
+          "caption": "筋トレをした人は\nほぼ変わらなかった",
+          "say": "一方、筋トレを続けた人たちは、骨の密度の変化が0.01パーセントと、ほとんど変わりませんでした。"
+        }
+      ],
+      "image": "dumbbell_woman.png",
+      "image_page": "https://www.irasutoya.com/2014/02/blog-post_9171.html"
+    },
+    {
+      "image_query": "杖 お爺さん",
+      "image_query_alt": "シニア 運動",
+      "topic": "高齢者の筋トレと速筋線維",
+      "category": "筋トレ",
+      "source": "Wang ほか（2017年・実験老年学誌）",
+      "pmid": "28232199",
+      "lines": [
+        {
+          "caption": "高齢でも\n速い筋肉は鍛えられる？",
+          "say": "高齢になると、瞬発力を出す筋肉は、鍛えにくくなるのでしょうか。"
+        },
+        {
+          "caption": "平均72歳の11人が\n高強度の筋トレ",
+          "say": "平均72歳の11人が、しっかりとした重さで、下半身の筋トレを行った実験があります。"
+        },
+        {
+          "caption": "瞬発力を出す筋肉が\n66%太くなった",
+          "say": "瞬発的な力を出す筋肉の繊維が、66パーセント太くなっていました。"
+        },
+        {
+          "caption": "歩く効率も\n若い人並みに改善",
+          "say": "歩く効率も12パーセント改善し、若い人に近い水準になりました。"
+        }
+      ],
+      "image": "tsue_koukikoureisya_ojiisan.png",
+      "image_page": "https://www.irasutoya.com/2019/01/blog-post_454.html"
+    },
+    {
+      "image_query": "布団 お婆さん",
+      "image_query_alt": "睡眠 高齢者",
+      "topic": "筋トレと睡眠（サルコペニアの高齢者）",
+      "category": "筋トレ",
+      "source": "de Sá Souza ほか（2022年・国際環境研究公衆衛生誌）",
+      "pmid": "36498393",
+      "lines": [
+        {
+          "caption": "筋トレで\n寝つきが良くなる？",
+          "say": "筋肉が落ちた高齢者で、筋トレをすると、寝つきが良くなるのでしょうか。"
+        },
+        {
+          "caption": "12週間の筋トレで\n比較",
+          "say": "筋肉の量が少ない高齢者を、12週間の筋トレで比べた実験があります。"
+        },
+        {
+          "caption": "寝つくまでの時間が\n約半分に",
+          "say": "寝つくまでの時間は、筋トレをした人で、およそ半分近くに短くなっていました。"
+        },
+        {
+          "caption": "深い眠りも\n増えていた",
+          "say": "体を休める深い眠りの割合も、増えていました。"
+        }
+      ],
+      "image": "sleep_futon_smartphone_woman.png",
+      "image_page": "https://www.irasutoya.com/2020/10/blog-post_67.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らない筋トレの雑学10選【論文で確認済み】ストレッチで筋力が落ちる",
+    "description": "ストレッチ、カフェイン、頻度、順番、可動域、血流制限、骨密度、速筋線維、睡眠まで。筋トレの雑学10個を、すべて論文の要旨で数値を確かめて紹介します。",
+    "tags": [
+      "雑学",
+      "筋トレ",
+      "ストレッチ",
+      "カフェイン",
+      "血流制限",
+      "骨密度",
+      "高齢者",
+      "睡眠",
+      "豆知識"
+    ],
+    "sources": [
+      "Simic L ほか. スカンジナビアスポーツ医学誌 2013;23:131-48 https://europepmc.org/article/MED/22316148",
+      "Grgic J. ニュートリション誌 2022;97:111604 https://europepmc.org/article/MED/35203046",
+      "Lasevicius T ほか. ヒューマンキネティクス誌 2019;68:135-43 https://europepmc.org/article/MED/31531139",
+      "Nunes JP ほか. 欧州スポーツ科学誌 2021;21:149-57 https://europepmc.org/article/MED/32077380",
+      "Pallarés JG ほか. スカンジナビアスポーツ医学誌 2021;31:1866-81 https://europepmc.org/article/MED/34170576",
+      "MacKenzie-Shalders K ほか. スポーツ科学誌 2020;38:1635-49 https://europepmc.org/article/MED/32397898",
+      "Fabero-Garrido R ほか. 臨床医学誌 2022;11:7389 https://europepmc.org/article/MED/36556004",
+      "Bocalini DS ほか. 加齢研究誌 2010;2010:760818 https://europepmc.org/article/MED/21188230",
+      "Wang E ほか. 実験老年学誌 2017;91:64-71 https://europepmc.org/article/MED/28232199",
+      "de Sá Souza H ほか. 国際環境研究公衆衛生誌 2022;19:16322 https://europepmc.org/article/MED/36498393"
+    ]
+  }
+}

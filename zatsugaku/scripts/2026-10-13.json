@@ -1,0 +1,346 @@
+{
+  "theme": "ビタミン",
+  "title": "9割が知らない ビタミンの雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\nビタミンの雑学",
+          "say": "知って得する、ビタミンの雑学。"
+        },
+        {
+          "caption": "全部、研究論文や\n公的資料で確認",
+          "say": "今日の10個は、ビタミンとミネラルを、研究論文や公的資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "にんじん",
+      "image_query_alt": "緑黄色野菜",
+      "topic": "ベータカロテンサプリと喫煙者の肺がんリスク",
+      "category": "ビタミン",
+      "source": "Omenn ほか（1996年・ニューイングランド医学誌）",
+      "pmid": "8602180",
+      "lines": [
+        {
+          "caption": "緑黄色野菜の色素は\nがんに良い？",
+          "say": "緑黄色野菜の色素、ベータカロテンのサプリは、がんの予防に良いのでしょうか。"
+        },
+        {
+          "caption": "喫煙者1万8千人に\nサプリを投与",
+          "say": "1万8314人の、喫煙者や石綿を扱う労働者が参加した試験があります。"
+        },
+        {
+          "caption": "肺がんが28%増え\n試験は中止に",
+          "say": "肺がんになるリスクが28%高くなり、試験は予定より早く中止されました。"
+        },
+        {
+          "caption": "よかれと思った\nサプリが逆の結果に",
+          "say": "良いと思って始めたサプリが、逆の結果になることもあります。"
+        }
+      ],
+      "image": "food_oden_ganmodoki.png",
+      "image_page": "https://www.irasutoya.com/2017/11/blog-post_646.html"
+    },
+    {
+      "image_query": "妊婦",
+      "image_query_alt": "葉酸",
+      "topic": "葉酸サプリと神経管閉鎖障害の再発予防",
+      "category": "ビタミン",
+      "source": "MRC Vitamin Study Research Group（1991年・ランセット）",
+      "pmid": "1677062",
+      "lines": [
+        {
+          "caption": "葉酸は妊娠前から\n摂ると良い？",
+          "say": "葉酸は、妊娠が分かる前から摂ると良いのでしょうか。"
+        },
+        {
+          "caption": "脳や脊髄の病気を\n経験した女性1817人",
+          "say": "脳や脊髄に関わる病気を経験した、1817人の女性が参加した試験です。"
+        },
+        {
+          "caption": "葉酸をとった群は\n再発が72%減った",
+          "say": "妊娠前から葉酸をとったグループは、再発のリスクが72%低くなっていました。"
+        },
+        {
+          "caption": "多くの国で穀物に\n葉酸を加える制度も",
+          "say": "多くの国では、穀物に葉酸を加える制度も作られました。"
+        }
+      ],
+      "image": "ninpu_pose_sims.png",
+      "image_page": "https://www.irasutoya.com/2018/11/blog-post_76.html"
+    },
+    {
+      "image_query": "わかめ",
+      "image_query_alt": "昆布",
+      "topic": "ヨウ素の摂取基準と日本人の摂取量",
+      "category": "ビタミン",
+      "source": "国立健康・栄養研究所「健康食品」の安全性・有効性情報",
+      "url": "https://hfnet.nibn.go.jp/mineral/detail680/",
+      "lines": [
+        {
+          "caption": "わかめや昆布の\nヨウ素、摂りすぎ？",
+          "say": "わかめや昆布に多いヨウ素は、摂りすぎると体に良くないのでしょうか。"
+        },
+        {
+          "caption": "成人の推奨量は\n1日130マイクログラム",
+          "say": "国の基準では、成人の推奨量は、1日130マイクログラムです。"
+        },
+        {
+          "caption": "日本人の摂取量は\n推奨量の10倍以上",
+          "say": "日本人の摂取量は、1日1000から3000マイクログラムと推定されています。"
+        },
+        {
+          "caption": "摂りすぎると\n甲状腺の働きが低下",
+          "say": "長く摂りすぎると、甲状腺の働きが低下することがあります。"
+        }
+      ],
+      "image": "soup_wakame.png",
+      "image_page": "https://www.irasutoya.com/2019/12/blog-post_828.html"
+    },
+    {
+      "image_query": "こむら返り",
+      "image_query_alt": "ふくらはぎ",
+      "topic": "マグネシウムサプリとこむら返り",
+      "category": "ビタミン",
+      "source": "Garrison ほか（2020年・コクラン・レビュー）",
+      "pmid": "32956536",
+      "lines": [
+        {
+          "caption": "こむら返りには\nマグネシウムが良い？",
+          "say": "足がつる、こむら返りには、マグネシウムのサプリが良いと言われています。"
+        },
+        {
+          "caption": "11件の試験\n735人分を分析",
+          "say": "11件の試験、735人分のデータをまとめた分析があります。"
+        },
+        {
+          "caption": "効果の差は\nはっきりしなかった",
+          "say": "プラセボと比べて、つる回数が減る効果は、はっきりしませんでした。"
+        },
+        {
+          "caption": "軽い下痢などの\n副作用も見られた",
+          "say": "軽い下痢などの副作用も見られました。"
+        }
+      ],
+      "image": "komuragaeri.png",
+      "image_page": "https://www.irasutoya.com/2014/10/blog-post_309.html"
+    },
+    {
+      "image_query": "のど飴",
+      "image_query_alt": "うがい",
+      "topic": "亜鉛トローチと風邪の期間",
+      "category": "ビタミン",
+      "source": "Hemilä（2011年・呼吸器医学誌）",
+      "pmid": "21769305",
+      "lines": [
+        {
+          "caption": "のど飴の亜鉛は\n風邪に役立つ？",
+          "say": "のどで溶かす、亜鉛を含んだトローチは、風邪に役立つのでしょうか。"
+        },
+        {
+          "caption": "高用量の酢酸亜鉛を\nとった試験では",
+          "say": "1日75ミリグラム以上の酢酸亜鉛のトローチをとった試験では、"
+        },
+        {
+          "caption": "風邪の期間が\n42%短くなった",
+          "say": "風邪の症状が続く期間が、平均で42%短くなっていました。"
+        },
+        {
+          "caption": "低用量では\n効果がなかった",
+          "say": "ただし、量が少ないトローチでは、効果が見られませんでした。"
+        }
+      ],
+      "image": "nodoame.png",
+      "image_page": "https://www.irasutoya.com/2014/08/blog-post_178.html"
+    },
+    {
+      "image_query": "牛乳",
+      "image_query_alt": "骨",
+      "topic": "カルシウムサプリと心筋梗塞リスク",
+      "category": "ビタミン",
+      "source": "Bolland ほか（2010年・英国医師会雑誌）",
+      "pmid": "20671013",
+      "lines": [
+        {
+          "caption": "カルシウムの\nサプリは骨に良い？",
+          "say": "骨のために、カルシウムのサプリを飲んでいる人は多いのではないでしょうか。"
+        },
+        {
+          "caption": "15件の試験\n1万2千人以上を分析",
+          "say": "15件の試験、1万2000人以上のデータをまとめた分析があります。"
+        },
+        {
+          "caption": "心筋梗塞のリスクが\n31%高くなった",
+          "say": "カルシウムのサプリで、心筋梗塞のリスクが31%高くなっていました。"
+        },
+        {
+          "caption": "骨折予防との\nバランスが課題に",
+          "say": "骨折予防の効果と、心臓への影響のバランスが課題です。"
+        }
+      ],
+      "image": "ofuro_drink_milk_woman.png",
+      "image_page": "https://www.irasutoya.com/2021/01/blog-post_417.html"
+    },
+    {
+      "image_query": "ブラジルナッツ",
+      "image_query_alt": "ナッツ",
+      "topic": "セレンサプリと2型糖尿病リスク",
+      "category": "ビタミン",
+      "source": "Stranges ほか（2007年・内科学年報）",
+      "pmid": "17620655",
+      "lines": [
+        {
+          "caption": "ミネラルのセレンは\n体に良いサプリ？",
+          "say": "抗酸化のミネラル、セレンのサプリは、体に良いものなのでしょうか。"
+        },
+        {
+          "caption": "1202人を\n平均7.7年追跡",
+          "say": "1202人を、平均7.7年間追いかけた試験があります。"
+        },
+        {
+          "caption": "2型糖尿病の\nリスクが1.55倍に",
+          "say": "セレンをとったグループは、2型糖尿病になるリスクが1.55倍でした。"
+        },
+        {
+          "caption": "血液中のセレンが\n多い人ほど高リスク",
+          "say": "もともと血液中のセレンが多かった人ほど、リスクが高くなっていました。"
+        }
+      ],
+      "image": "nut_pecan.png",
+      "image_page": "https://www.irasutoya.com/2018/08/blog-post_341.html"
+    },
+    {
+      "image_query": "しびれ",
+      "image_query_alt": "手 しびれ",
+      "topic": "ビタミンB6サプリと末梢神経障害",
+      "category": "ビタミン",
+      "source": "van Hunsel ほか（2018年・薬剤安全性誌）",
+      "pmid": "29737502",
+      "lines": [
+        {
+          "caption": "ビタミンB6の\n大量摂取は安全？",
+          "say": "ビタミンB6をサプリで大量にとり続けるのは、安全なのでしょうか。"
+        },
+        {
+          "caption": "オランダで90件の\nしびれの報告",
+          "say": "オランダでは、手足のしびれなどを訴えた、90件の報告が集まりました。"
+        },
+        {
+          "caption": "錠剤の量は\n1.4〜100ミリグラム",
+          "say": "錠剤に含まれる量は、1.4から100ミリグラムまで差がありました。"
+        },
+        {
+          "caption": "少ない量でも\n危険とは言えない",
+          "say": "量が少ないサプリでも、危険性は否定できないとされています。"
+        }
+      ],
+      "image": "seiza_shibireru_osoushiki_woman.png",
+      "image_page": "https://www.irasutoya.com/2018/11/blog-post_841.html"
+    },
+    {
+      "image_query": "物忘れ",
+      "image_query_alt": "お年寄り 考える",
+      "topic": "マルチビタミン・ミネラルサプリと高齢者の認知機能",
+      "category": "ビタミン",
+      "source": "Baker ほか（2023年・米国アルツハイマー病協会誌）",
+      "pmid": "36102337",
+      "lines": [
+        {
+          "caption": "総合サプリは\n頭の働きと関係ある？",
+          "say": "総合的なビタミン・ミネラルのサプリは、頭の働きに関係あるのでしょうか。"
+        },
+        {
+          "caption": "65歳以上2262人が\n3年間サプリ試験",
+          "say": "65歳以上の2262人が、3年間サプリを試した試験です。"
+        },
+        {
+          "caption": "記憶・思考のテストで\n成績がわずかに向上",
+          "say": "記憶や思考のテストの成績が、わずかに良くなっていました。"
+        },
+        {
+          "caption": "頭の老化速度が\n60%ゆっくりに",
+          "say": "老化のスピードが、およそ60%ゆっくりになった計算です。"
+        }
+      ],
+      "image": "roujin_sagashimono_woman.png",
+      "image_page": "https://www.irasutoya.com/2014/01/blog-post_3356.html"
+    },
+    {
+      "image_query": "サプリメント 瓶",
+      "image_query_alt": "錠剤",
+      "topic": "高用量ビタミンEサプリと全死亡リスク",
+      "category": "ビタミン",
+      "source": "Miller ほか（2005年・内科学年報）",
+      "pmid": "15537682",
+      "lines": [
+        {
+          "caption": "ビタミンEは\n多ければ良い？",
+          "say": "抗酸化のビタミンEは、多くとればとるほど良いのでしょうか。"
+        },
+        {
+          "caption": "19件の試験\n13万人以上を分析",
+          "say": "19件の試験、13万人以上のデータをまとめた分析があります。"
+        },
+        {
+          "caption": "1日400単位以上で\n死亡リスクが上昇",
+          "say": "400国際単位以上をとった人は、死亡リスクがわずかに高くなっていました。"
+        },
+        {
+          "caption": "摂りすぎないことも\n大切な栄養の知識",
+          "say": "ビタミンは、摂りすぎないことも、大切な知識の一つです。"
+        }
+      ],
+      "image": "medical_medicine.png",
+      "image_page": "https://www.irasutoya.com/2017/01/blog-post_780.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らないビタミンの雑学10選【カルシウムで心筋梗塞31%増】",
+    "description": "ビタミンとミネラルの不足・過剰・サプリについて、論文や公的資料で確かめた10の話です。",
+    "tags": [
+      "雑学",
+      "ビタミン",
+      "ミネラル",
+      "サプリメント",
+      "カルシウム",
+      "葉酸",
+      "亜鉛",
+      "セレン",
+      "健康",
+      "豆知識"
+    ],
+    "sources": [
+      "Omenn GS ほか. ニューイングランド医学誌 1996;334:1150-5 https://europepmc.org/article/MED/8602180",
+      "MRC Vitamin Study Research Group. ランセット 1991;338:131-137 https://europepmc.org/article/MED/1677062",
+      "国立健康・栄養研究所「健康食品」の安全性・有効性情報「ヨウ素」 https://hfnet.nibn.go.jp/mineral/detail680/",
+      "Garrison SR ほか. コクラン・レビュー 2020;9:CD009402 https://europepmc.org/article/MED/32956536",
+      "Hemilä H. 呼吸器医学誌 2011;5:51-58 https://europepmc.org/article/MED/21769305",
+      "Bolland MJ ほか. 英国医師会雑誌 2010;341:c3691 https://europepmc.org/article/MED/20671013",
+      "Stranges S ほか. 内科学年報 2007;147:217-223 https://europepmc.org/article/MED/17620655",
+      "van Hunsel F ほか. 薬剤安全性誌 2018;41:859-869 https://europepmc.org/article/MED/29737502",
+      "Baker LD ほか. 米国アルツハイマー病協会誌 2023;19:1308-1319 https://europepmc.org/article/MED/36102337",
+      "Miller ER ほか. 内科学年報 2005;142:37-46 https://europepmc.org/article/MED/15537682"
+    ]
+  }
+}

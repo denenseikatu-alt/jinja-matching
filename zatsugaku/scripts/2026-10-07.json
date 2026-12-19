@@ -1,0 +1,343 @@
+{
+  "theme": "ダイエット",
+  "title": "9割が知らない ダイエットの雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\nダイエットの雑学",
+          "say": "知って得する、ダイエットの雑学。"
+        },
+        {
+          "caption": "全部、研究論文や\n公的資料で確かめました",
+          "say": "今日の10個は、すべて研究論文や公的資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "早食い",
+      "image_query_alt": "ラーメンを食べる人",
+      "topic": "早食い・満腹まで食べる習慣と肥満",
+      "category": "ダイエット",
+      "source": "Maruyama ほか（2008年・英国医師会雑誌）",
+      "pmid": "18940848",
+      "lines": [
+        {
+          "caption": "早食いで\n肥満リスクは?",
+          "say": "早食いをすると、肥満になりやすいのでしょうか。"
+        },
+        {
+          "caption": "日本人3287人を\n調査",
+          "say": "日本の成人、3287人を対象にした調査があります。"
+        },
+        {
+          "caption": "早食いも満腹まで食べも\nリスク約2倍",
+          "say": "早食いも満腹まで食べる習慣も、肥満のリスクを2倍近く高めていました。"
+        },
+        {
+          "caption": "両方当てはまる人は\nリスクが3倍以上",
+          "say": "両方当てはまる人は、肥満のリスクが3倍以上になっていました。"
+        }
+      ],
+      "image": "hayagui.png",
+      "image_page": "https://www.irasutoya.com/2014/08/blog-post_158.html"
+    },
+    {
+      "image_query": "朝食",
+      "image_query_alt": "パン",
+      "topic": "朝食の有無と減量効果",
+      "category": "ダイエット",
+      "source": "Dhurandhar ほか（2014年・米国臨床栄養学雑誌）",
+      "pmid": "24898236",
+      "lines": [
+        {
+          "caption": "朝食は絶対\n食べるべき?",
+          "say": "朝食は絶対に食べるべき、と思っていませんか。"
+        },
+        {
+          "caption": "16週間、朝食の有無を\n指定する実験",
+          "say": "太り気味の人に、16週間、朝食の有無を指定した実験があります。"
+        },
+        {
+          "caption": "体重の変化に\nはっきりした差はなし",
+          "say": "どちらの指示でも、体重の変化にはっきりした差はありませんでした。"
+        },
+        {
+          "caption": "普段の習慣を変えても\n結果は同じ",
+          "say": "普段、朝食を食べる人も食べない人も、指示を変えても結果は同じでした。"
+        }
+      ],
+      "image": "pan_toast_jam.png",
+      "image_page": "https://www.irasutoya.com/2018/11/blog-post_90.html"
+    },
+    {
+      "image_query": "食事制限",
+      "image_query_alt": "ダイエット",
+      "topic": "低脂質食と低炭水化物食の比較",
+      "category": "ダイエット",
+      "source": "Gardner ほか（2018年・米国医師会雑誌）",
+      "pmid": "29466592",
+      "lines": [
+        {
+          "caption": "低脂質か低炭水化物、\nどちらが痩せる?",
+          "say": "低脂質ダイエットと低炭水化物ダイエット、どちらが痩せやすいのでしょうか。"
+        },
+        {
+          "caption": "609人を12か月間\n追跡した実験",
+          "say": "609人を、12か月間追いかけた実験があります。"
+        },
+        {
+          "caption": "体重の減り方に\n統計的な差はなし",
+          "say": "低脂質は5.3キロ、低炭水化物は6.0キロの減少で、差はありませんでした。"
+        },
+        {
+          "caption": "体質や血糖の指標でも\n向き不向きは分からず",
+          "say": "体質や血糖に関わる指標を調べても、どちらが向いているかは分かりませんでした。"
+        }
+      ],
+      "image": "drink_cola_zero_petbottle.png",
+      "image_page": "https://www.irasutoya.com/2020/12/blog-post_725.html"
+    },
+    {
+      "image_query": "断食",
+      "image_query_alt": "空腹",
+      "topic": "隔日断食と通常のカロリー制限の比較",
+      "category": "ダイエット",
+      "source": "Trepanowski ほか（2017年・米国医師会雑誌 内科版）",
+      "pmid": "28459931",
+      "lines": [
+        {
+          "caption": "1日ごと断食で\nよく痩せる?",
+          "say": "1日ごとに断食をすれば、食事制限よりよく痩せるのでしょうか。"
+        },
+        {
+          "caption": "肥満の100人を\n1年間追跡",
+          "say": "肥満の100人を、1年間追いかけた実験があります。"
+        },
+        {
+          "caption": "体重の減り方は\nほぼ同じ",
+          "say": "1年後の体重の減り方は、断食でも普通の食事制限でもほぼ同じでした。"
+        },
+        {
+          "caption": "途中でやめた人は\n38%と最多",
+          "say": "断食のグループは38パーセントが途中でやめ、29パーセントより多くなっていました。"
+        }
+      ],
+      "image": "hunger_strike.png",
+      "image_page": "https://www.irasutoya.com/2016/02/blog-post_464.html"
+    },
+    {
+      "image_query": "居眠り",
+      "image_query_alt": "体重計",
+      "topic": "睡眠不足が食事制限の効果に与える影響",
+      "category": "ダイエット",
+      "source": "Nedeltcheva ほか（2010年・米国内科学会誌）",
+      "pmid": "20921542",
+      "lines": [
+        {
+          "caption": "寝不足だと\nダイエットは失敗する?",
+          "say": "寝不足のまま食事制限をすると、ダイエットは失敗しやすいのでしょうか。"
+        },
+        {
+          "caption": "太り気味の10人が\n2週間の食事制限",
+          "say": "太り気味の10人に、2週間の食事制限をしてもらった実験があります。"
+        },
+        {
+          "caption": "睡眠が5.5時間だと\n脂肪の減りが55%減",
+          "say": "睡眠が5.5時間だと、8.5時間の時より脂肪の減りが55パーセント少なくなりました。"
+        },
+        {
+          "caption": "その分、筋肉の減りは\n60%多かった",
+          "say": "その代わりに、筋肉などの除脂肪体重が60パーセント多く減っていました。"
+        }
+      ],
+      "image": "sleep_inemuri_reclining_chair_woman.png",
+      "image_page": "https://www.irasutoya.com/2019/10/blog-post_12.html"
+    },
+    {
+      "image_query": "ペットボトルの水",
+      "image_query_alt": "甘い飲み物",
+      "topic": "人工甘味料入り飲料と水の減量効果比較",
+      "category": "ダイエット",
+      "source": "Peters ほか（2016年・肥満専門誌「Obesity」）",
+      "pmid": "26708700",
+      "lines": [
+        {
+          "caption": "人工甘味料の飲み物は\nダイエットの邪魔?",
+          "say": "人工甘味料入りの飲み物は、ダイエットの邪魔になると思われがちです。"
+        },
+        {
+          "caption": "水だけの人と\n比べた実験",
+          "say": "減量中に、水だけを飲む人と比べた実験があります。"
+        },
+        {
+          "caption": "1年後、水は2.45kg減\n甘味料入りは6.21kg減",
+          "say": "1年後、水は2.45キロ、甘味料入りの飲み物は6.21キロ減っていました。"
+        },
+        {
+          "caption": "甘味料入りの方が\n減量を保てていた",
+          "say": "人工甘味料入りの飲み物を選んだ人の方が、体重を大きく減らせていました。"
+        }
+      ],
+      "image": "water_petbottle_roka.png",
+      "image_page": "https://www.irasutoya.com/2020/06/blog-post_1.html"
+    },
+    {
+      "image_query": "手帳に記録",
+      "image_query_alt": "日記",
+      "topic": "食事記録（セルフモニタリング）と減量",
+      "category": "ダイエット",
+      "source": "Burke ほか（2011年・米国栄養士会雑誌）",
+      "pmid": "21185970",
+      "lines": [
+        {
+          "caption": "食べたものを記録すると\n痩せやすい?",
+          "say": "食べたものを記録するだけで、痩せやすくなるのでしょうか。"
+        },
+        {
+          "caption": "1993年から\n関連する研究をまとめた分析",
+          "say": "1993年以降の関連する研究をまとめた分析があります。"
+        },
+        {
+          "caption": "記録する人ほど\n減量に成功していた",
+          "say": "食事や体重をこまめに記録していた人ほど、減量に成功していました。"
+        },
+        {
+          "caption": "研究の質はまだ弱いが\n傾向は一貫",
+          "say": "研究の質としてはまだ弱いものの、この傾向は一貫して見られました。"
+        }
+      ],
+      "image": "book_nikkichou_yume.png",
+      "image_page": "https://www.irasutoya.com/2018/04/blog-post_10.html"
+    },
+    {
+      "image_query": "体重計",
+      "image_query_alt": "お腹をつまむ",
+      "topic": "体重減少後のホルモンの長期変化",
+      "category": "ダイエット",
+      "source": "Sumithran ほか（2011年・ニューイングランド医学誌）",
+      "pmid": "22029981",
+      "lines": [
+        {
+          "caption": "ダイエット後の\nリバウンドが多い理由",
+          "say": "ダイエットの後、リバウンドしやすいのには、理由があります。"
+        },
+        {
+          "caption": "50人が10週間で\n平均13.5kg減量",
+          "say": "50人が、10週間で平均13.5キロ減量した実験があります。"
+        },
+        {
+          "caption": "1年後も食欲ホルモンは\n元に戻らない",
+          "say": "1年後も、食欲に関わるホルモンの多くが、元の値に戻っていませんでした。"
+        },
+        {
+          "caption": "空腹感も\n増えたままだった",
+          "say": "空腹感も、ダイエット前より強いままでした。"
+        }
+      ],
+      "image": "kenkoushindan03_taijuu_boy.png",
+      "image_page": "https://www.irasutoya.com/2019/02/blog-post_585.html"
+    },
+    {
+      "image_query": "友達",
+      "image_query_alt": "グループ",
+      "topic": "肥満の社会的伝染（友人・兄弟・配偶者）",
+      "category": "ダイエット",
+      "source": "Christakis・Fowler（2007年・ニューイングランド医学誌）",
+      "pmid": "17652652",
+      "lines": [
+        {
+          "caption": "肥満は友達から\n伝染する?",
+          "say": "肥満は、友達から伝染するという言い方をされることがあります。"
+        },
+        {
+          "caption": "1万2067人を\n32年間追跡",
+          "say": "1万2067人を、32年間追いかけた研究があります。"
+        },
+        {
+          "caption": "友達が肥満になると\nリスクが57%増加",
+          "say": "親しい友達が肥満になると、自分の肥満リスクも57パーセント増えていました。"
+        },
+        {
+          "caption": "配偶者や兄弟より\n友達の影響が大きかった",
+          "say": "この影響は、配偶者や兄弟姉妹の場合よりも大きいものでした。"
+        }
+      ],
+      "image": "friends_frienemy_woman.png",
+      "image_page": "https://www.irasutoya.com/2026/08/frenemywoman.html"
+    },
+    {
+      "image_query": "テレビ",
+      "image_query_alt": "体重計に乗る人",
+      "topic": "激やせ番組参加者の6年後の代謝適応",
+      "category": "ダイエット",
+      "source": "Fothergill ほか（2016年・肥満専門誌「Obesity」）",
+      "pmid": "27136388",
+      "lines": [
+        {
+          "caption": "テレビの激やせ番組\n6年後はどうなった?",
+          "say": "テレビの激やせ番組に出た人たちは、6年後、どうなっていたのでしょうか。"
+        },
+        {
+          "caption": "30週間で平均58kg減\nその後を追跡",
+          "say": "30週間で平均58キロ減量した参加者を、その後も追いかけた研究があります。"
+        },
+        {
+          "caption": "6年後、平均41kgが\n戻ってしまった",
+          "say": "6年後には、平均で41キロが戻ってしまっていました。"
+        },
+        {
+          "caption": "安静時のカロリー消費も\n6年間落ちたままだった",
+          "say": "安静にしている時に消費するカロリーも、6年間、低いままでした。"
+        }
+      ],
+      "image": "satsuei_bamiri_standin.png",
+      "image_page": "https://www.irasutoya.com/2021/07/blog-post_13.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らないダイエットの雑学10選【早食いで肥満リスク3倍】",
+    "description": "早食い・断食・睡眠・人工甘味料まで、ダイエットにまつわる10個の雑学を、論文と公的資料で確かめました。",
+    "tags": [
+      "雑学",
+      "ダイエット",
+      "肥満予防",
+      "断食",
+      "食事制限",
+      "体重管理",
+      "豆知識"
+    ],
+    "sources": [
+      "Maruyama K ほか. 英国医師会雑誌 2008;337:a2002 https://europepmc.org/article/MED/18940848",
+      "Dhurandhar EJ ほか. 米国臨床栄養学雑誌 2014;100(2):507-13 https://europepmc.org/article/MED/24898236",
+      "Gardner CD ほか. 米国医師会雑誌 2018;319(7):667-679 https://europepmc.org/article/MED/29466592",
+      "Trepanowski JF ほか. 米国医師会雑誌 内科版 2017;177(7):930-938 https://europepmc.org/article/MED/28459931",
+      "Nedeltcheva AV ほか. 米国内科学会誌 2010;153(7):435-41 https://europepmc.org/article/MED/20921542",
+      "Peters JC ほか. 肥満専門誌Obesity 2016;24(2):297-304 https://europepmc.org/article/MED/26708700",
+      "Burke LE ほか. 米国栄養士会雑誌 2011;111(1):92-102 https://europepmc.org/article/MED/21185970",
+      "Sumithran P ほか. ニューイングランド医学誌 2011;365(17):1597-1604 https://europepmc.org/article/MED/22029981",
+      "Christakis NA, Fowler JH. ニューイングランド医学誌 2007;357(4):370-9 https://europepmc.org/article/MED/17652652",
+      "Fothergill E ほか. 肥満専門誌Obesity 2016;24(8):1612-9 https://europepmc.org/article/MED/27136388"
+    ]
+  }
+}
