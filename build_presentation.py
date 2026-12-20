@@ -341,7 +341,7 @@ def main() -> None:
         speaker = voice.get("speaker", 9)
 
         def say(text: str, path: Path) -> None:
-            synth_voicevox(text, speaker, args.host, path)
+            synth_voicevox(text, speaker, args.host, path, voice.get("pitch", 0.0), voice.get("speed"))
         credit = speaker_credit(speaker, args.host)
 
     # Gemini は1日の回数制限が厳しいので、数場面ぶん（約600字）をまとめて1回で作る

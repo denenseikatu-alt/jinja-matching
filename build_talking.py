@@ -369,7 +369,7 @@ def main() -> None:
             n += 1
             wav = audio_dir / f"{n:04d}.wav"
             if not wav.exists():
-                synth(line, speaker, args.host, wav, voice.get("pitch", 0.0))
+                synth(line, speaker, args.host, wav, voice.get("pitch", 0.0), voice.get("speed"))
             first_wav = first_wav or wav
             dur = wav_duration(wav)
             timeline.append(wav)
