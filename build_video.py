@@ -232,8 +232,8 @@ def draw_slide(
 
 
 # 話者ごとの話す速さ（VOICEVOX の speedScale。1.0 で話者そのまま）
-# 2026-12-20 オーナー指示: 凛（後鬼 人間ver.・27）はもう少し早く話す
-SPEAKER_SPEED = {27: 1.2}
+# 2026-12-20 オーナー指示: 凛（後鬼 人間ver.・27）はもう少し早く話す → 2026-12-21 1.25 倍に
+SPEAKER_SPEED = {27: 1.25}
 
 
 def synth(text: str, speaker: int, host: str, out_path: Path, pitch: float = 0.0,
