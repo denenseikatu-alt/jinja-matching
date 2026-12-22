@@ -1,0 +1,343 @@
+{
+  "theme": "ビタミン",
+  "title": "9割が知らない ビタミンの雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\nビタミンの雑学",
+          "say": "知って得する、ビタミンの雑学。"
+        },
+        {
+          "caption": "全部、研究論文で\n確かめました",
+          "say": "今日の10個は、すべて研究論文や国の資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "サプリメント",
+      "image_query_alt": "ビタミン剤",
+      "topic": "ビタミンEサプリと前立腺がんリスク",
+      "category": "ビタミン",
+      "source": "Klein EA ほか（2011年・米国医師会雑誌）",
+      "pmid": "21990298",
+      "lines": [
+        {
+          "caption": "ビタミンEは\n体にいい？",
+          "say": "ビタミンEのサプリは、体にいいと思っていませんか。"
+        },
+        {
+          "caption": "3万5千人以上を\n7年近く追跡",
+          "say": "3万5千人以上の男性を、7年近く追いかけた試験があります。"
+        },
+        {
+          "caption": "ビタミンE単独で\n前立腺がんが増加",
+          "say": "ビタミンEだけを飲み続けた人たちで、前立腺がんになる人が増えていました。"
+        },
+        {
+          "caption": "偽薬と比べて\nリスクは17%高い",
+          "say": "何も入っていない薬と比べて、リスクは17パーセント高くなっていたのです。"
+        }
+      ],
+      "image": "medical_kusuri_takusan_woman.png",
+      "image_page": "https://www.irasutoya.com/2018/04/blog-post_7.html"
+    },
+    {
+      "image_query": "帆船",
+      "image_query_alt": "オレンジ",
+      "topic": "壊血病とジェームズ・リンドの実験",
+      "category": "ビタミン",
+      "source": "Tröhler U（2005年・英国王立医学会誌）",
+      "pmid": "16260808",
+      "lines": [
+        {
+          "caption": "世界初の臨床試験は\n壊血病の治療法",
+          "say": "世界最初の臨床試験は、壊血病の治療法を調べた実験だったと言われています。"
+        },
+        {
+          "caption": "1747年、船医が\n船員12人で実験",
+          "say": "1747年、船医のリンドが、壊血病の12人の船員を、2人ずつ6つの組に分けました。"
+        },
+        {
+          "caption": "オレンジとレモンの組\nだけ回復",
+          "say": "オレンジとレモンを食べた組だけが、はっきりと回復していたのです。"
+        },
+        {
+          "caption": "原因は、のちの\nビタミンC発見で判明",
+          "say": "この原因は、のちに、ビタミンシーの不足だとわかりました。"
+        }
+      ],
+      "image": "fune_hansen_kaiyoumaru.png",
+      "image_page": "https://www.irasutoya.com/2018/01/blog-post_170.html"
+    },
+    {
+      "image_query": "フラスコ",
+      "image_query_alt": "化学者",
+      "topic": "ビタミンの名前の由来",
+      "category": "ビタミン",
+      "source": "Semba RD（2012年・国際ビタミン栄養学研究誌）",
+      "pmid": "23798048",
+      "lines": [
+        {
+          "caption": "「ビタミン」の名前\n誰が付けた？",
+          "say": "ビタミンという名前は、誰が付けたか知っていますか。"
+        },
+        {
+          "caption": "1912年\nポーランドの化学者が命名",
+          "say": "1912年、ポーランドの化学者フンクが名付けました。"
+        },
+        {
+          "caption": "生命を意味する\n「ビタ」が語源",
+          "say": "生命を意味するビタと、化合物を意味するアミンを合わせた言葉です。"
+        },
+        {
+          "caption": "壊血病・脚気など\n5つの病気の研究から",
+          "say": "壊血病や脚気、くる病など、5つの欠乏症の研究をもとに提案されました。"
+        }
+      ],
+      "image": "science_hakase_shippai.png",
+      "image_page": "https://www.irasutoya.com/2019/05/blog-post_73.html"
+    },
+    {
+      "image_query": "胃",
+      "image_query_alt": "高齢者 男性",
+      "topic": "高齢者のビタミンB12吸収低下",
+      "category": "ビタミン",
+      "source": "Baik HW, Russell RM（1999年・栄養学年次レビュー）",
+      "pmid": "10448529",
+      "lines": [
+        {
+          "caption": "ビタミンB12は\n歳とともに吸収低下",
+          "say": "ビタミンB12は、歳を取るほど吸収しにくくなります。"
+        },
+        {
+          "caption": "60歳以上の\n10〜15%が不足気味",
+          "say": "60歳以上の、10から15パーセントほどが不足気味だと報告されています。"
+        },
+        {
+          "caption": "原因は胃酸が減る\n萎縮性胃炎",
+          "say": "原因の多くは、胃酸の分泌が減る萎縮性胃炎です。"
+        },
+        {
+          "caption": "食品中のビタミンB12は\n特に吸収しにくい",
+          "say": "食品のたんぱく質と結びついたビタミンB12は、特に吸収しにくくなります。"
+        }
+      ],
+      "image": "medical_irou_boy.png",
+      "image_page": "https://www.irasutoya.com/2018/07/blog-post_406.html"
+    },
+    {
+      "image_query": "納豆",
+      "image_query_alt": "薬",
+      "topic": "納豆とワルファリンの相互作用",
+      "category": "ビタミン",
+      "source": "医薬品医療機器総合機構（PMDA）「お薬相談コーナー」",
+      "url": "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0016.html",
+      "lines": [
+        {
+          "caption": "納豆を食べては\nいけない人がいる",
+          "say": "納豆を食べてはいけない人が、いることを知っていますか。"
+        },
+        {
+          "caption": "血を固まりにくく\nする薬を飲む人",
+          "say": "血を固まりにくくする薬を、飲んでいる人です。"
+        },
+        {
+          "caption": "納豆のビタミンKが\n薬の効果を弱める",
+          "say": "納豆に多く含まれるビタミンKが、薬の効果を弱めてしまいます。"
+        },
+        {
+          "caption": "影響は\n数日間続く",
+          "say": "この影響は、数日間続くとされています。"
+        }
+      ],
+      "image": "food_nattou_tamago_gohan.png",
+      "image_page": "https://www.irasutoya.com/2021/12/blog-post_24.html"
+    },
+    {
+      "image_query": "骨",
+      "image_query_alt": "松葉杖",
+      "topic": "ビタミンA過剰摂取と骨折リスク",
+      "category": "ビタミン",
+      "source": "Melhus H ほか（1998年・米国内科学会誌）",
+      "pmid": "9841582",
+      "lines": [
+        {
+          "caption": "ビタミンAも\n摂りすぎはよくない",
+          "say": "ビタミンAも、摂りすぎるとよくありません。"
+        },
+        {
+          "caption": "閉経後の女性\n約1100人を調査",
+          "say": "閉経後の女性、およそ1100人を調べた研究では、"
+        },
+        {
+          "caption": "レチノール1mg増で\n骨折リスク68%増",
+          "say": "レチノールの摂取量が1日1ミリグラム増えるごとに、股関節の骨折リスクが68パーセント高くなっていました。"
+        },
+        {
+          "caption": "骨密度も\n同時に低下していた",
+          "say": "骨密度も、同時に低下していたのです。"
+        }
+      ],
+      "image": "music_earphone_kotsudendou.png",
+      "image_page": "https://www.irasutoya.com/2025/03/blog-post_944.html"
+    },
+    {
+      "image_query": "錠剤",
+      "image_query_alt": "薬瓶",
+      "topic": "マルチビタミンと死亡リスク",
+      "category": "ビタミン",
+      "source": "Loftfield E ほか（2024年・米国医師会雑誌 ネットワークオープン版）",
+      "pmid": "38922615",
+      "lines": [
+        {
+          "caption": "マルチビタミンで\n長生きできる？",
+          "say": "マルチビタミンを飲むと、長生きできるのでしょうか。"
+        },
+        {
+          "caption": "39万人以上を\n最長27年追跡",
+          "say": "39万人以上を、最長27年間追いかけた研究では、"
+        },
+        {
+          "caption": "毎日飲む人と\n飲まない人を比較",
+          "say": "毎日欠かさず飲む人と、飲まない人を比較したところ、"
+        },
+        {
+          "caption": "死亡リスクに\n違いはなかった",
+          "say": "死亡のリスクに、違いは見られませんでした。"
+        }
+      ],
+      "image": "medical_medicine.png",
+      "image_page": "https://www.irasutoya.com/2017/01/blog-post_780.html"
+    },
+    {
+      "image_query": "日光浴",
+      "image_query_alt": "太陽",
+      "topic": "ビタミンDとうつ予防",
+      "category": "ビタミン",
+      "source": "Okereke OI ほか（2020年・米国医師会雑誌）",
+      "pmid": "32749491",
+      "lines": [
+        {
+          "caption": "ビタミンDで\nうつは防げる？",
+          "say": "ビタミンDを飲むと、うつを防げるのでしょうか。"
+        },
+        {
+          "caption": "50歳以上\n1万8千人以上で試験",
+          "say": "50歳以上、1万8千人以上を対象にした試験では、"
+        },
+        {
+          "caption": "5年以上飲んでも\n発症率はほぼ同じ",
+          "say": "5年以上飲み続けても、うつになった人の割合は、ほとんど同じでした。"
+        },
+        {
+          "caption": "予防効果は\nはっきりしなかった",
+          "say": "ビタミンDに、うつを防ぐ効果があるとは、はっきり言えませんでした。"
+        }
+      ],
+      "image": "nikkouyoku_woman.png",
+      "image_page": "https://www.irasutoya.com/2020/05/blog-post_422.html"
+    },
+    {
+      "image_query": "赤ちゃん",
+      "image_query_alt": "哺乳瓶",
+      "topic": "新生児のビタミンK欠乏性出血症予防",
+      "category": "ビタミン",
+      "source": "エーザイ株式会社「ケイツーシロップ0.2%」添付文書",
+      "url": "https://pins.japic.or.jp/pdf/newPINS/00052439.pdf",
+      "lines": [
+        {
+          "caption": "赤ちゃんは全員\nビタミンKを飲む",
+          "say": "日本の赤ちゃんは、ほぼ全員、ビタミンKのシロップを飲んでいます。"
+        },
+        {
+          "caption": "出血する病気を\n防ぐため",
+          "say": "ビタミンK欠乏性出血症を防ぐためです。"
+        },
+        {
+          "caption": "生後すぐ・1週間後\n1か月後の3回",
+          "say": "生まれてすぐと、1週間後、1か月後の、合わせて3回飲みます。"
+        },
+        {
+          "caption": "国内の試験でも\n効果が確認された",
+          "say": "国内の臨床試験でも、この予防投与の有用性が確かめられています。"
+        }
+      ],
+      "image": "baby_komoriuta_papa.png",
+      "image_page": "https://www.irasutoya.com/2020/12/blog-post_299.html"
+    },
+    {
+      "image_query": "採血",
+      "image_query_alt": "健康診断",
+      "topic": "日本人のビタミンD摂取不足",
+      "category": "ビタミン",
+      "source": "厚生労働省「令和元年国民健康・栄養調査結果の概要」",
+      "url": "https://www.mhlw.go.jp/content/10900000/000687163.pdf",
+      "lines": [
+        {
+          "caption": "日本人の98%は\nビタミンD不足",
+          "say": "日本人の98パーセントは、ビタミンDが不足しているという報告があります。"
+        },
+        {
+          "caption": "健康診断を受けた\n5518人を調査",
+          "say": "健康診断を受けた、5518人を調べた研究では、"
+        },
+        {
+          "caption": "血液中の濃度が\n目安を下回る",
+          "say": "血液中のビタミンDの濃度が、目安となる数値を下回っていました。"
+        },
+        {
+          "caption": "国の調査でも\n摂取量は目安量未満",
+          "say": "国の調査でも、平均の摂取量は、目安量の8.5マイクログラムを下回っています。"
+        }
+      ],
+      "image": "kenkoushindan09_saiketsu_girl.png",
+      "image_page": "https://www.irasutoya.com/2019/06/blog-post_629.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らないビタミンの雑学10選【サプリで前立腺がんリスク17%増】",
+    "description": "ビタミンにまつわる10個の雑学を、論文や国の資料で確かめてお届けします。サプリの摂りすぎのリスクから、赤ちゃんが飲むビタミンKシロップまで。",
+    "tags": [
+      "雑学",
+      "ビタミン",
+      "サプリメント",
+      "ビタミンD",
+      "納豆",
+      "健康",
+      "豆知識"
+    ],
+    "sources": [
+      "Klein EA ほか. 米国医師会雑誌 2011;306(14):1549-1556 https://europepmc.org/article/MED/21990298",
+      "Tröhler U. 英国王立医学会誌 2005;98(11):519-522 https://europepmc.org/article/MED/16260808",
+      "Semba RD. 国際ビタミン栄養学研究誌 2012;82(5):310-315 https://europepmc.org/article/MED/23798048",
+      "Baik HW, Russell RM. 栄養学年次レビュー 1999;19:357-377 https://europepmc.org/article/MED/10448529",
+      "医薬品医療機器総合機構（PMDA）「お薬相談コーナー」 https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0016.html",
+      "Melhus H ほか. 米国内科学会誌 1998;129(10):770-778 https://europepmc.org/article/MED/9841582",
+      "Loftfield E ほか. 米国医師会雑誌 ネットワークオープン版 2024;7(6):e2418729 https://europepmc.org/article/MED/38922615",
+      "Okereke OI ほか. 米国医師会雑誌 2020;324(5):471-480 https://europepmc.org/article/MED/32749491",
+      "エーザイ株式会社「ケイツーシロップ0.2%」添付文書（2023年4月改訂）",
+      "厚生労働省「令和元年国民健康・栄養調査結果の概要」"
+    ]
+  }
+}

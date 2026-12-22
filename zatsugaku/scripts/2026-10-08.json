@@ -1,0 +1,324 @@
+{
+  "theme": "がんと生活習慣",
+  "title": "9割が知らない がんと生活習慣の雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\nがんと生活習慣の雑学",
+          "say": "知って得する、がんと生活習慣の雑学。"
+        },
+        {
+          "caption": "全部、国の資料や\n論文で確かめました",
+          "say": "今日の10個は、国立がん研究センターの資料や論文で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "日本酒 顔が赤い",
+      "image_query_alt": "お酒 乾杯",
+      "topic": "体質と飲酒による食道がんリスク",
+      "category": "がんと生活習慣",
+      "source": "Matsuo ほか（2001年・Carcinogenesis、国立がん研究センター資料に引用）",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "お酒を飲むと\n顔が赤くなる人は？",
+          "say": "お酒を飲むと顔が赤くなる人、周りにいませんか。"
+        },
+        {
+          "caption": "体質によって\nがんリスクが変わる",
+          "say": "お酒を分解する力が弱い体質の人ほど、がんになりやすいと分かっています。"
+        },
+        {
+          "caption": "大量に飲むと\n食道がんが49.6倍",
+          "say": "その体質の人が大量に飲酒すると、食道がんのリスクが49.6倍になるという報告があります。"
+        },
+        {
+          "caption": "お酒に強い人も\n7.8倍に上昇",
+          "say": "お酒に強い体質の人でも、大量に飲めばリスクは7.8倍に上がっていました。"
+        }
+      ],
+      "image": "drink_bin_futa.png",
+      "image_page": "https://www.irasutoya.com/2020/01/blog-post_195.html"
+    },
+    {
+      "image_query": "ピロリ菌",
+      "image_query_alt": "胃カメラ",
+      "topic": "感染が占めるがんの原因の割合",
+      "category": "がんと生活習慣",
+      "source": "Inoue ほか（2022年・Global Health & Medicine、国立がん研究センター資料に引用）",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "がんの原因で\n一番多いのは？",
+          "say": "日本人のがんの原因として、一番多いものは何だと思いますか。"
+        },
+        {
+          "caption": "答えは\n感染でした",
+          "say": "答えは感染です。女性のがんで最も多く、男性でも2番目に多い要因でした。"
+        },
+        {
+          "caption": "肝炎ウイルスや\nピロリ菌などが関係",
+          "say": "肝炎ウイルスやピロリ菌などへの感染で、がんのリスクが確実に高くなります。"
+        },
+        {
+          "caption": "検査や治療で\nリスクを減らせる",
+          "say": "検査や治療、予防接種を受けることで、がんになるリスクを確実に減らせます。"
+        }
+      ],
+      "image": "medical_pirori_kokikensa.png",
+      "image_page": "https://www.irasutoya.com/2015/10/blog-post_53.html"
+    },
+    {
+      "image_query": "禁煙",
+      "image_query_alt": "タバコを吸う人",
+      "topic": "喫煙と全てのがんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "がんの最大要因は\nたばこ",
+          "say": "日本人のがんの要因のうち、最も多いのが、たばこです。"
+        },
+        {
+          "caption": "吸う人は\nリスクが約1.5倍",
+          "say": "たばこを吸う人は、吸わない人に比べて、がんになるリスクが確実に高く、約1.5倍です。"
+        },
+        {
+          "caption": "男性のがんの\n23.6%は喫煙が原因",
+          "say": "日本人男性のがんのうち23.6パーセントは、喫煙が原因と考えられています。"
+        }
+      ],
+      "image": "nicotine_gum.png",
+      "image_page": "https://www.irasutoya.com/2019/09/blog-post_96.html"
+    },
+    {
+      "image_query": "タバコの煙",
+      "image_query_alt": "煙たい",
+      "topic": "受動喫煙と肺がん・乳がんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "自分が吸わなくても\n油断は禁物",
+          "say": "自分はたばこを吸わなくても、油断はできません。"
+        },
+        {
+          "caption": "他人の煙でも\n肺がんリスクが上昇",
+          "say": "他人のたばこの煙を吸う受動喫煙でも、肺がんになるリスクは確実に高くなります。"
+        },
+        {
+          "caption": "乳がんの\nリスクも高まる可能性",
+          "say": "乳がんになるリスクも、高くなる可能性があると評価されています。"
+        }
+      ],
+      "image": "denshi_kanetsu_tabako.png",
+      "image_page": "https://www.irasutoya.com/2016/10/blog-post_798.html"
+    },
+    {
+      "image_query": "ビール",
+      "image_query_alt": "乾杯",
+      "topic": "飲酒量とがんになるリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版、日本人男性を対象とした研究を引用)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "お酒を飲む人は\nリスクが確実に上昇",
+          "say": "お酒を飲む人は、がんになるリスクが確実に高くなり、量が少ないほどリスクは低くなります。"
+        },
+        {
+          "caption": "目安は純粋な\nアルコールで23g",
+          "say": "目安の量は、純粋なアルコールで23グラム、ビール500ミリリットル缶1本と少しです。"
+        },
+        {
+          "caption": "46g以上で\nリスク約40%上昇",
+          "say": "この倍の46グラム以上を飲む人は、がんになるリスクが約40パーセント高くなっていました。"
+        },
+        {
+          "caption": "69g以上では\n約60%高かった",
+          "say": "69グラム以上を飲む人では、リスクが約60パーセント高くなっていました。"
+        }
+      ],
+      "image": "dring_bottlecan_beer.png",
+      "image_page": "https://www.irasutoya.com/2020/10/blog-post_23.html"
+    },
+    {
+      "image_query": "みそ汁",
+      "image_query_alt": "猫舌",
+      "topic": "塩分・熱い飲食物とがんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "塩辛い料理や\n熱々の食事が好き？",
+          "say": "塩辛い料理や、熱々の食事が好きな人は、少し注意が必要かもしれません。"
+        },
+        {
+          "caption": "塩分が多いほど\n胃がんリスクが上昇",
+          "say": "塩分の多い食事を多くとる人ほど、胃がんになるリスクがほぼ確実に高くなります。"
+        },
+        {
+          "caption": "熱いまま食べると\n食道がんリスクが上昇",
+          "say": "飲み物や食べ物を熱いままとり続けると、食道がんになるリスクがほぼ確実に高くなります。"
+        },
+        {
+          "caption": "目安は塩分\n男性7.5g未満",
+          "say": "国の目安は、食塩を1日に男性7.5グラム未満、女性6.5グラム未満です。"
+        }
+      ],
+      "image": "food_misoshiru_toufu_wakame.png",
+      "image_page": "https://www.irasutoya.com/2018/02/blog-post_155.html"
+    },
+    {
+      "image_query": "八百屋",
+      "image_query_alt": "果物かご",
+      "topic": "野菜・果物の摂取とがんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "野菜と果物で\n下がるがんがある",
+          "say": "野菜と果物をしっかりとると、リスクが下がるがんがあります。"
+        },
+        {
+          "caption": "食道がんの\nリスクがほぼ確実に低下",
+          "say": "特に食道がんでは、リスクがほぼ確実に下がることが分かっています。"
+        },
+        {
+          "caption": "目安は野菜350g\n果物200gほど",
+          "say": "国の目安は、野菜が1日350グラム以上、果物は200グラムほどです。"
+        }
+      ],
+      "image": "job_yaoya.png",
+      "image_page": "https://www.irasutoya.com/2013/07/blog-post_2231.html"
+    },
+    {
+      "image_query": "ウォーキング",
+      "image_query_alt": "犬の散歩",
+      "topic": "身体活動と大腸がんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "座りっぱなしより\n体を動かす",
+          "say": "座りっぱなしの生活より、体を動かす生活の方が、がんの予防に役立ちます。"
+        },
+        {
+          "caption": "よく動く人ほど\n大腸がんが少ない",
+          "say": "仕事や運動でよく動く人ほど、大腸がんのリスクが低いと、ほぼ確実に評価されています。"
+        },
+        {
+          "caption": "乳がんの\nリスクも低い可能性",
+          "say": "乳がんになるリスクも、低くなる可能性があります。"
+        }
+      ],
+      "image": "walking_group_cap.png",
+      "image_page": "https://www.irasutoya.com/2016/09/blog-post_68.html"
+    },
+    {
+      "image_query": "体重計",
+      "image_query_alt": "メタボ",
+      "topic": "体重とがんのリスク",
+      "category": "がんと生活習慣",
+      "source": "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(2026年版)",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "太りすぎも\nがんに関わる",
+          "say": "太りすぎも、がんのリスクに関わっています。"
+        },
+        {
+          "caption": "閉経後は乳がん\nリスクが確実に上昇",
+          "say": "閉経後の女性では、体重が重いほど、乳がんになるリスクが確実に高くなります。"
+        },
+        {
+          "caption": "大腸がんの\nリスクも上がる",
+          "say": "男女とも、体重が重いほど、大腸がんになるリスクがほぼ確実に高くなっていきます。"
+        },
+        {
+          "caption": "目安は体格指数\n21から25",
+          "say": "がんのリスクを減らす観点では、体格指数が21から25の範囲がよいとされています。"
+        }
+      ],
+      "image": "kenkoushindan03_taijuu_boy.png",
+      "image_page": "https://www.irasutoya.com/2019/02/blog-post_585.html"
+    },
+    {
+      "image_query": "ガッツポーズ",
+      "image_query_alt": "健康 元気",
+      "topic": "5つの生活習慣とがんになるリスク",
+      "category": "がんと生活習慣",
+      "source": "Sasazuki ほか（2012年・Preventive Medicine、国立がん研究センター資料に引用）",
+      "url": "https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "lines": [
+        {
+          "caption": "5つの習慣を\n全部守るとどうなる？",
+          "say": "今日紹介した生活習慣を、全部守るとどうなるのでしょうか。"
+        },
+        {
+          "caption": "14万人を\n追跡した調査",
+          "say": "40歳から69歳の男女、14万人以上を追いかけた調査があります。"
+        },
+        {
+          "caption": "5つ実践した人は\n男性で43%リスク低下",
+          "say": "5つを実践した人は、男性でがんになるリスクが43パーセント低かったと推計されました。"
+        },
+        {
+          "caption": "女性では\n37%低かった",
+          "say": "女性でも、37パーセント低かったと推計されています。"
+        }
+      ],
+      "image": "genki_pose_schoolgirl.png",
+      "image_page": "https://www.irasutoya.com/2026/04/yarukigirl.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らないがんと生活習慣の雑学10選【体質で食道がんリスク49.6倍】",
+    "description": "今日は「がんと生活習慣」の雑学を10個、国立がん研究センターの資料や査読論文で確かめてお届けします。",
+    "tags": [
+      "雑学",
+      "がんと生活習慣",
+      "がん予防",
+      "生活習慣",
+      "喫煙",
+      "飲酒",
+      "食生活",
+      "豆知識"
+    ],
+    "sources": [
+      "国立がん研究センター「科学的根拠に基づくがん予防法5+1」(がんを知るシリーズ301、2026年8月第3版) https://ganjoho.jp/public/qa_links/brochure/pdf/301.pdf",
+      "Matsuo K ほか. Carcinogenesis 2001;22(6):913-6（上記資料に引用）",
+      "Sasazuki S ほか. Preventive Medicine 2012;54(2):112-6（上記資料に引用）",
+      "Inoue M ほか. Global Health & Medicine 2022;4(1):26-36（上記資料に引用）",
+      "厚生労働省「国民健康・栄養調査」2023年",
+      "厚生労働省「日本人の食事摂取基準（2025年版）」"
+    ]
+  }
+}

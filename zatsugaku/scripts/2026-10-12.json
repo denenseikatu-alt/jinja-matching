@@ -1,0 +1,340 @@
+{
+  "theme": "健康長寿",
+  "title": "9割が知らない 健康長寿の雑学10選",
+  "speaker": 13,
+  "gemini_voice": "Charon",
+  "items": [
+    {
+      "image": "hirameki_man.png",
+      "lines": [
+        {
+          "caption": "知って得する\n健康長寿の雑学",
+          "say": "知って得する、健康長寿の雑学。"
+        },
+        {
+          "caption": "全部、研究論文で\n確かめました",
+          "say": "今日の10個は、すべて研究論文や公的な資料で確かめた話です。"
+        }
+      ]
+    },
+    {
+      "image_query": "片足立ち",
+      "image_query_alt": "バランス運動 高齢者",
+      "topic": "片足立ちと死亡リスク",
+      "category": "健康長寿",
+      "source": "Araujo ほか（2022年・英国スポーツ医学誌）",
+      "pmid": "35728834",
+      "lines": [
+        {
+          "caption": "片足立ち10秒\nできますか？",
+          "say": "片足立ちを10秒、キープできますか。"
+        },
+        {
+          "caption": "51~75歳の\n1702人を調査",
+          "say": "51歳から75歳の、1702人を、7年間追いかけた研究があります。"
+        },
+        {
+          "caption": "できなかった人は\n死亡リスク1.84倍",
+          "say": "10秒間、片足で立てなかった人は、死亡のリスクが1.84倍でした。"
+        },
+        {
+          "caption": "全体の2割が\n10秒に失敗",
+          "say": "片足立ちに失敗した人は、全体の20%にのぼりました。"
+        }
+      ],
+      "image": "kataashidachi_woman.png",
+      "image_page": "https://www.irasutoya.com/2015/05/blog-post_831.html"
+    },
+    {
+      "image_query": "太極拳",
+      "image_query_alt": "太極拳 高齢者",
+      "topic": "太極拳と転倒予防",
+      "category": "健康長寿",
+      "source": "Lomas-Vega ほか（2017年・米国老年医学会誌）",
+      "pmid": "28736853",
+      "lines": [
+        {
+          "caption": "太極拳で\n転倒は減る？",
+          "say": "ゆっくり動く太極拳で、転倒は本当に減るのでしょうか。"
+        },
+        {
+          "caption": "10件の研究\n高齢者が参加",
+          "say": "高齢者を対象にした、10件の研究をまとめた分析があります。"
+        },
+        {
+          "caption": "転倒が\n約43%減った",
+          "say": "半年ほどの期間では、転倒の回数がおよそ43%減っていました。"
+        },
+        {
+          "caption": "けがを伴う転倒は\n約半分に",
+          "say": "けがを伴う転倒も、およそ半分に減っていました。"
+        }
+      ],
+      "image": "kung-fu_woman.png",
+      "image_page": "https://www.irasutoya.com/2016/09/blog-post_601.html"
+    },
+    {
+      "image_query": "体操 高齢者",
+      "image_query_alt": "ラジオ体操",
+      "topic": "運動プログラムと転倒予防",
+      "category": "健康長寿",
+      "source": "Sherrington ほか（2019年・コクラン・レビュー）",
+      "pmid": "30703272",
+      "lines": [
+        {
+          "caption": "運動で\n転倒は防げる？",
+          "say": "運動を続けると、転倒は本当に防げるのでしょうか。"
+        },
+        {
+          "caption": "108件・2万人超\nの研究をまとめた分析",
+          "say": "108件の研究、2万3千人以上をまとめた分析があります。"
+        },
+        {
+          "caption": "転倒の回数が\n23%減った",
+          "say": "運動を続けた人は、転倒の回数が23%減っていました。"
+        },
+        {
+          "caption": "バランス運動の\n組み合わせが効果的",
+          "say": "バランスを使う運動を組み合わせると、特に効果が高くなっていました。"
+        }
+      ],
+      "image": "radio_taisou.png",
+      "image_page": "https://www.irasutoya.com/2012/03/blog-post_5475.html"
+    },
+    {
+      "image_query": "椅子 立ち上がり",
+      "image_query_alt": "スクワット 高齢者",
+      "topic": "椅子立ち上がりテストと転倒",
+      "category": "健康長寿",
+      "source": "Applebaum ほか（2017年・プロスワン）",
+      "pmid": "28464024",
+      "lines": [
+        {
+          "caption": "椅子から\n何回立てますか？",
+          "say": "30秒間に、椅子から何回立ち上がれますか。"
+        },
+        {
+          "caption": "平均91歳\n53人を調査",
+          "say": "平均91歳で施設に入所している、53人の高齢者を調べた研究です。"
+        },
+        {
+          "caption": "回数が少ないほど\n転倒が多かった",
+          "say": "立ち上がれる回数が少ない人ほど、転倒が多くなっていました。"
+        },
+        {
+          "caption": "握力テストより\n手軽にできる目安",
+          "say": "特別な器具がなくても、手軽にできる体力の目安になります。"
+        }
+      ],
+      "image": "undou_isu_suwaritachi_squat_old.png",
+      "image_page": "https://www.irasutoya.com/2017/04/blog-post_977.html"
+    },
+    {
+      "image_query": "猫背",
+      "image_query_alt": "姿勢 高齢者",
+      "topic": "円背姿勢と死亡リスク",
+      "category": "健康長寿",
+      "source": "Kado ほか（2004年・米国老年医学会誌）",
+      "pmid": "15450042",
+      "lines": [
+        {
+          "caption": "猫背は\n寿命に関わる？",
+          "say": "強い猫背の姿勢は、寿命に関わっているのでしょうか。"
+        },
+        {
+          "caption": "1353人の\n高齢者を調査",
+          "say": "1353人の高齢者を調べた、アメリカの研究があります。"
+        },
+        {
+          "caption": "強い円背の人は\n死亡リスク1.4倍",
+          "say": "背中が強く丸まっている人は、死亡のリスクが1.4倍でした。"
+        },
+        {
+          "caption": "特に\n動脈の病気で死亡",
+          "say": "特に、動脈の病気による死亡との関連が強く見られました。"
+        }
+      ],
+      "image": "body_nekoze_woman.png",
+      "image_page": "https://www.irasutoya.com/2019/01/blog-post_34.html"
+    },
+    {
+      "image_query": "杖 高齢者",
+      "image_query_alt": "転倒 高齢者",
+      "topic": "転倒恐怖と活動量の悪循環",
+      "category": "健康長寿",
+      "source": "Tsai ほか（2024年・BMCパブリックヘルス）",
+      "pmid": "39508228",
+      "lines": [
+        {
+          "caption": "転ぶのが怖くて\n動かなくなる？",
+          "say": "転ぶのが怖くて動かなくなると、どうなるのでしょうか。"
+        },
+        {
+          "caption": "70歳以上\n600人を調査",
+          "say": "70歳以上の600人を調べた、台湾の研究があります。"
+        },
+        {
+          "caption": "両方ある人は\n転倒リスク2.35倍",
+          "say": "転ぶ怖さと活動量の少なさが重なると、転倒のリスクが2.35倍でした。"
+        },
+        {
+          "caption": "怖さが動かない\nきっかけになることも",
+          "say": "転ぶことへの怖さが、動かなくなるきっかけになることもあります。"
+        }
+      ],
+      "image": "tsue_koukikoureisya_obaasan.png",
+      "image_page": "https://www.irasutoya.com/2019/01/blog-post_467.html"
+    },
+    {
+      "image_query": "ランニングマシン",
+      "image_query_alt": "マラソン",
+      "topic": "心肺持久力と死亡リスク",
+      "category": "健康長寿",
+      "source": "Mandsager ほか（2018年・米国医師会雑誌 ネットワークオープン版）",
+      "pmid": "30646252",
+      "lines": [
+        {
+          "caption": "体力が高いと\n長生きできる？",
+          "say": "体力が高い人ほど、長生きできるのでしょうか。"
+        },
+        {
+          "caption": "12万人超を\n調べた研究",
+          "say": "12万人以上を対象にした、運動負荷試験の研究があります。"
+        },
+        {
+          "caption": "体力が低い人は\n死亡リスク約5倍",
+          "say": "体力が最も低かった人は、最も高かった人より死亡リスクが約5倍でした。"
+        },
+        {
+          "caption": "体力が高いほど\n良い傾向が続いた",
+          "say": "体力が高いほど良い傾向は、上限なく続いていました。"
+        }
+      ],
+      "image": "gym_running_people.png",
+      "image_page": "https://www.irasutoya.com/2018/09/blog-post_313.html"
+    },
+    {
+      "image_query": "ウォーキング 中年",
+      "image_query_alt": "脳 健康",
+      "topic": "中年期の体力と認知症リスク",
+      "category": "健康長寿",
+      "source": "DeFina ほか（2013年・内科学年報）",
+      "pmid": "23381040",
+      "lines": [
+        {
+          "caption": "中年期の体力が\n将来の脳を守る？",
+          "say": "中年期の体力の高さが、将来の脳を守るのでしょうか。"
+        },
+        {
+          "caption": "1万9千人超を\n平均25年追跡",
+          "say": "1万9千人以上を、平均25年間追いかけた研究があります。"
+        },
+        {
+          "caption": "体力が高い人は\n認知症リスク36%低い",
+          "say": "体力が最も高かった人は、認知症のリスクが36%低くなっていました。"
+        },
+        {
+          "caption": "ウォーキングなどで\n体力は高められる",
+          "say": "ウォーキングなどの有酸素運動で、体力の指標は高められると考えられています。"
+        }
+      ],
+      "image": "body_nou_good.png",
+      "image_page": "https://www.irasutoya.com/2014/08/blog-post_6.html"
+    },
+    {
+      "image_query": "ふくらはぎ",
+      "image_query_alt": "メジャー 測定",
+      "topic": "ふくらはぎの太さと死亡リスク",
+      "category": "健康長寿",
+      "source": "Li ほか（2022年・栄養・健康・加齢学誌）",
+      "pmid": "36156674",
+      "lines": [
+        {
+          "caption": "ふくらはぎの太さで\n寿命が分かる？",
+          "say": "ふくらはぎの太さで、寿命の目安が分かるのでしょうか。"
+        },
+        {
+          "caption": "37件・6万人超\nの研究をまとめた分析",
+          "say": "37件の研究、6万2千人以上をまとめた分析があります。"
+        },
+        {
+          "caption": "1cm太いごとに\n死亡リスク5%低い",
+          "say": "ふくらはぎが1センチ太いごとに、死亡のリスクが5%低くなっていました。"
+        }
+      ],
+      "image": "undou_calf_raise.png",
+      "image_page": "https://www.irasutoya.com/2020/11/blog-post_24.html"
+    },
+    {
+      "image_query": "歯",
+      "image_query_alt": "入れ歯",
+      "topic": "歯の数と死亡リスク",
+      "category": "健康長寿",
+      "source": "Österberg ほか（2008年・地域歯科学・口腔疫学誌）",
+      "pmid": "18474058",
+      "lines": [
+        {
+          "caption": "自分の歯の数を\n数えてみてください",
+          "say": "今、自分の歯が何本残っているか、数えてみてください。"
+        },
+        {
+          "caption": "70歳の\n1803人を調査",
+          "say": "70歳の1803人を、7年間追いかけたスウェーデンの研究です。"
+        },
+        {
+          "caption": "歯が1本減るごとに\n死亡リスク4%増",
+          "say": "歯が1本減るごとに、死亡のリスクが4%高くなっていました。"
+        },
+        {
+          "caption": "歯の定期検診が\n勧められています",
+          "say": "歯の定期的な検診を受けることが、勧められています。"
+        }
+      ],
+      "image": "character_ha_shibou.png",
+      "image_page": "https://www.irasutoya.com/2021/01/blog-post_814.html"
+    },
+    {
+      "image": "uroko_man.png",
+      "lines": [
+        {
+          "caption": "いくつ\n知っていましたか？",
+          "say": "いくつ、知っていましたか。"
+        },
+        {
+          "caption": "出典は\n概要欄にまとめています",
+          "say": "出典は、概要欄にまとめています。"
+        },
+        {
+          "caption": "チャンネル登録\nお願いします",
+          "say": "役に立ったら、チャンネル登録をお願いします。"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "9割が知らない健康長寿の雑学10選【片足立ち10秒失敗で死亡リスク1.8倍】",
+    "description": "体力と寿命、転ばない体、姿勢にまつわる雑学10個を、すべて研究論文や公的資料で確かめて紹介します。",
+    "tags": [
+      "雑学",
+      "健康長寿",
+      "転倒予防",
+      "太極拳",
+      "体力",
+      "認知症予防",
+      "長寿",
+      "豆知識"
+    ],
+    "sources": [
+      "Araujo CG ほか. 英国スポーツ医学誌 2022;56:975-80 https://europepmc.org/article/MED/35728834",
+      "Lomas-Vega R ほか. 米国老年医学会誌 2017;65:2037-43 https://europepmc.org/article/MED/28736853",
+      "Sherrington C ほか. コクラン・レビュー 2019;1:CD012424 https://europepmc.org/article/MED/30703272",
+      "Applebaum EV ほか. プロスワン 2017;12:e0176946 https://europepmc.org/article/MED/28464024",
+      "Kado DM ほか. 米国老年医学会誌 2004;52:1662-7 https://europepmc.org/article/MED/15450042",
+      "Tsai YJ ほか. BMCパブリックヘルス 2024;24:3066 https://europepmc.org/article/MED/39508228",
+      "Mandsager K ほか. 米国医師会雑誌 ネットワークオープン版 2018;1:e183605 https://europepmc.org/article/MED/30646252",
+      "DeFina LF ほか. 内科学年報 2013;158:162-8 https://europepmc.org/article/MED/23381040",
+      "Li X ほか. 栄養・健康・加齢学誌 2022;26:826-38 https://europepmc.org/article/MED/36156674",
+      "Österberg T ほか. 地域歯科学・口腔疫学誌 2008;36:258-68 https://europepmc.org/article/MED/18474058"
+    ]
+  }
+}
