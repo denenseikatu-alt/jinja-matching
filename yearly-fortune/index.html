@@ -64,6 +64,7 @@ footer .copy{font-size:11px;color:var(--ink2)}
 </style>
 <style>
 html{scroll-padding-top:78px}.feature-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}.feature-menu a{display:block;min-height:110px;padding:18px;border:1px solid var(--line);background:#fff;border-radius:12px;box-shadow:0 8px 24px #9d786815;overflow-wrap:anywhere}.feature-menu strong{display:block;margin-bottom:5px}.feature-menu span{font-size:14px;color:var(--ink2)}.types{display:flex;flex-wrap:wrap;gap:8px;padding:0!important;list-style:none}.types li{padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px}.feature-price{font-size:1.45rem;color:var(--goldD);font-weight:800}.buy-link{max-width:100%;white-space:normal;justify-content:center;text-align:center}.minor{font-size:.86rem;color:var(--ink2)}.callout-soft{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;margin:14px 0}@media(max-width:520px){.wrap{padding:0 16px}.feature-menu{grid-template-columns:1fr}.feature-menu a{min-height:auto;padding:14px}.cta{padding:18px}.buy-link{width:100%;font-size:14px;padding:12px 15px}}
+.year-picker{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin:0 0 12px}.year-picker select{flex:1 1 190px;min-width:0;padding:12px 14px;border:1px solid var(--gold);background:#fff;color:var(--ink);border-radius:10px;font-size:16px}.year-picker button{border:none;cursor:pointer;justify-content:center;white-space:normal;text-align:center;flex:1 1 220px}.year-types{display:grid;gap:10px;margin:12px 0 20px}.year-type{scroll-margin-top:80px;border:1px solid var(--line);background:white;border-radius:12px;overflow:hidden}.year-type summary{cursor:pointer;padding:14px 17px;line-height:1.65;font-size:15px;color:var(--ink);overflow-wrap:anywhere}.year-type summary strong{margin-right:8px;color:var(--goldD)}.year-type summary span{color:var(--ink2);font-size:.9rem}.year-type[open] summary{background:var(--bgAlt)}.year-type-content{padding:16px 17px}.year-type-content p:last-child{margin-bottom:0}.year-type summary:focus-visible,.year-picker button:focus-visible,.year-picker select:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}@media(max-width:520px){.year-picker{display:grid;grid-template-columns:1fr}.year-type summary span{display:block;margin-left:1.3em}.year-type-content{padding:14px}}
 </style></head><body>
 <header class="col-hd"><div class="hd"><a class="brand serif" href="/jinja-matching/"><span class="mk">⛩</span>神社マッチング</a><nav class="menu"><a href="/jinja-matching/">ホーム</a><a href="/jinja-matching/column/">コラム</a><a href="/jinja-matching/#tool">神社診断</a><a href="/jinja-matching/#about-lp">使い方</a></nav></div></header>
 <main class="wrap">
@@ -79,12 +80,46 @@ html{scroll-padding-top:78px}.feature-menu{display:grid;grid-template-columns:re
 <p><strong>無料診断は今までどおり無料です。</strong> こちらは二つの章を含む、任意購入の共通デジタル読本です。購入しなくても神社診断の結果や利用条件は変わりません。</p>
 <h2 id="review-2026">2026年の総締めくくり占い</h2>
 <p>8つの願いタイプごとに、今年どんなことを振り返るか、何を大切にし、何を手放すかを考える章です。過去の出来事を言い当てるものではなく、自分の経験から答えを見つけるためのヒントを届けます。</p>
-<div class="callout-soft"><h3 style="margin-top:0">無料試読｜年末の問い</h3><p>今年、誰かの一言に救われたことがあったなら、その人を一人思い出してみてください。まず感謝すること。できなかったことを振り返るのはその後でも構いません。</p><p class="minor">本編には願い8タイプ別の問い、振り返り、参拝のヒントを収録しています。</p></div>
+<div class="callout-soft"><h3 style="margin-top:0">無料試読｜年末の問い</h3><p>今年、誰かの一言に救われたことがあったなら、その人を一人思い出してみてください。まず感謝すること。できなかったことを振り返るのはその後でも構いません。</p><p class="minor">有料PDFの2026年章には願い8タイプ別の問い、振り返り、参拝のヒントを収録しています。</p></div>
 <h2 id="outlook-2027">2027年の年間総占い</h2>
-<p>選んだ願いごとに、2027年をどのように過ごすかのテーマ、仕事・学び、人間関係、金銭や暮らしの考え方、1〜3月・4〜6月・7〜9月・10〜12月の行動ヒントをまとめています。</p>
-<h3>まず、あなたの願いタイプを選ぶ</h3><ul class="types"><li>縁結び</li><li>学業成就</li><li>商売繁盛</li><li>健康長寿</li><li>家内安全</li><li>安産祈願</li><li>交通安全</li><li>厄除け</li></ul>
-<p>無料の神社マッチングで選んだ願いの中から、2027年に一番大切にしたいものをお読みください。複数タイプを読むこともできます。生年月日や個人情報の入力は不要です。</p>
+<section aria-labelledby="year-overview">
+<h3 id="year-overview">2027年はどんな年？</h3>
+<div class="callout-soft"><p><strong>2027年は丁未（ひのとのひつじ・未年）。</strong> 日本の暦の干支では、2026年の丙午に続く年です。本サイトのオリジナル占いでは、羊の穏やかな歩みをイメージに「小さな一歩を、周りとの調和につなげる年」と読みます。世の中や未来の出来事を予測・保証するものではありません。</p><p>春は始めることを一つ、夏は無理なく続けること、秋は積み重ねを確かめること、冬は来年に残すものを選ぶこと。参拝をするなら混雑や体調、各神社の実際の案内を優先しながら、暮らしを振り返る小さな節目として楽しんでみてはいかがでしょう。</p><p class="minor">干支の確認：<a href="https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/caldb.cgi?day=20&amp;div=1&amp;divu=3&amp;gen=1&amp;gengo=a000&amp;jg=2&amp;len=19&amp;lenu=3&amp;month=7&amp;type=0&amp;year=2027" target="_blank" rel="noopener noreferrer">国立天文台暦計算室 日本の暦日データベース</a>（暦の事実。占いの解釈は本サイト独自です。）</p></div>
+</section>
+<section aria-labelledby="personal-year">
+<h3 id="personal-year">あなたの属性別・2027年の個別年間運勢</h3>
+<p>無料の神社マッチングで選んだ願いの中から、今年最も大切にしたいものを選んでください。複数タイプを読むこともできます。願いに基づく一般的な読み物で、特定の人の未来を断定する個別鑑定ではありません。生年月日や個人情報の入力・送信は不要です。</p>
+<p><label for="fortune-select"><strong>今の願いを選ぶ</strong></label></p>
+<div class="year-picker"><select id="fortune-select" aria-label="願いタイプ"><option value="en">縁結び</option><option value="study">学業成就</option><option value="business">商売繁盛</option><option value="health">健康長寿</option><option value="family">家内安全</option><option value="birth">安産祈願</option><option value="traffic">交通安全</option><option value="protection">厄除け</option></select><button type="button" class="btn" id="fortune-show">私の2027年の運勢を見る</button></div>
+<p class="minor" id="fortune-status" role="status" aria-live="polite">または、以下の8タイプを直接開いてお読みいただけます。</p>
+<div class="year-types" id="fortune-results"><details class="year-type" id="fortune-en"><summary><strong>縁結びタイプ</strong><span>相手を探すだけでなく、言葉の通じる場所を増やす</span></summary><div class="year-type-content"><p><strong>総合運：</strong>人とのご縁は、相手の気持ちも含めて育つもの。今年のテーマは急いで答えを求めず、話して心地よい関係を少しずつ増やすことです。</p><p><strong>仕事・学び：</strong>新しい誘いには即答せず、日程と気持ちを確かめてから返事を。</p><p><strong>人間関係：</strong>連絡のきっかけを一つ作り、会いやすい場所や無理のない頻度を選ぶ。</p><p><strong>暮らし・金銭：</strong>交際費は使う目的を決めてから。</p><p><strong>季節の行動ヒント：</strong>年初に気になる人へ挨拶、春は興味の場へ、夏は一人の時間、秋冬は感謝を伝える。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-study"><summary><strong>学業成就タイプ</strong><span>小さな疑問を、わかる喜びに変える</span></summary><div class="year-type-content"><p><strong>総合運：</strong>その日できた勉強の量より、昨日より一つ理解できたことを重ねる年として読みます。</p><p><strong>仕事・学び：</strong>人に教えてもらったら、自分の言葉で伝え直す。</p><p><strong>人間関係：</strong>分からないところを一つずつ質問できる関係をつくる。</p><p><strong>暮らし・金銭：</strong>教材や道具を増やす前に、今使っているものを活用する。</p><p><strong>季節の行動ヒント：</strong>年初に課題を選び、春は基礎の反復、夏は振り返り、秋冬は完成したものを残す。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-business"><summary><strong>商売繁盛タイプ</strong><span>一つの価値を磨き、続く形に</span></summary><div class="year-type-content"><p><strong>総合運：</strong>大きな儲けを予告するのではなく、何が相手に役立っているかを確かめ、続けられる仕事に磨きをかける年として楽しんでください。</p><p><strong>仕事・学び：</strong>小さな改善を試し、数字と利用者の反応で判断。</p><p><strong>人間関係：</strong>約束したことは書き残し、無理な約束を増やさない。</p><p><strong>暮らし・金銭：</strong>固定費と手元資金を先に点検。投機の判断に占いを使わない。</p><p><strong>季節の行動ヒント：</strong>年初に棚卸し、春に説明を改善、夏に反応を確認、秋冬に続ける仕事を選ぶ。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-health"><summary><strong>健康長寿タイプ</strong><span>身体の声を聞き、予定に余白を</span></summary><div class="year-type-content"><p><strong>総合運：</strong>気合いで乗り切るより、疲れや体調に合わせて暮らしを調整する年という読み方です。健康や治療の結果を占うものではありません。</p><p><strong>仕事・学び：</strong>作業の区切りと休憩をあらかじめ予定する。</p><p><strong>人間関係：</strong>周囲に助けを求めることも自然な選択。</p><p><strong>暮らし・金銭：</strong>健康商品を買う前に必要性を確認し、体調・症状は医療者へ相談。</p><p><strong>季節の行動ヒント：</strong>年初に生活時間を確認、春は無理のない外出、夏は暑さへの備え、秋冬は休息の確保。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-family"><summary><strong>家内安全タイプ</strong><span>安心のための約束を一人で抱えない</span></summary><div class="year-type-content"><p><strong>総合運：</strong>暮らしの安心は、一人が全部を背負うことではなく、役割を相談して分け合うところからという年のテーマです。</p><p><strong>仕事・学び：</strong>家庭と仕事の予定を先に見える場所に共有。</p><p><strong>人間関係：</strong>大切な相手へ気持ちを言葉にし、家事や世話を分担。</p><p><strong>暮らし・金銭：</strong>共同の支出と緊急時の連絡先を整理。</p><p><strong>季節の行動ヒント：</strong>年初に連絡先、春に分担、夏に外出計画、秋冬に一年の感謝を共有。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-birth"><summary><strong>安産祈願タイプ</strong><span>予定より、本人の希望と安心を</span></summary><div class="year-type-content"><p><strong>総合運：</strong>妊娠・出産の可否、時期、結果は占いで判断できません。今年の読み物は、自分の心身を尊重し、頼れるところを増やすためのものです。</p><p><strong>仕事・学び：</strong>必要に応じて仕事や予定を調整できるようにする。</p><p><strong>人間関係：</strong>本人の気持ちを優先し、相談しやすい相手を確認。</p><p><strong>暮らし・金銭：</strong>必要な支出や利用できる制度について情報を確認し、医療の判断は専門家へ。</p><p><strong>季節の行動ヒント：</strong>年初に相談先を確認、春は余裕ある計画、夏は体調優先、秋冬は感謝と休息。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-traffic"><summary><strong>交通安全タイプ</strong><span>速さより、無事に着く段取り</span></summary><div class="year-type-content"><p><strong>総合運：</strong>移動の運勢を事故の予知とせず、出発前の小さな準備を大切にする年として読んでください。</p><p><strong>仕事・学び：</strong>初めて行く場所では道順と時間に余白を。</p><p><strong>人間関係：</strong>待ち合わせでは遅れる可能性も早めに伝える。</p><p><strong>暮らし・金銭：</strong>安全に必要な費用・車両点検を優先し、疲れたら無理をしない。</p><p><strong>季節の行動ヒント：</strong>年初にいつもの道、春に代替手段、夏は天候と疲れ、秋冬は移動時の安全を見直す。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details>
+<details class="year-type" id="fortune-protection"><summary><strong>厄除けタイプ</strong><span>不安を数えるより、整えられることを</span></summary><div class="year-type-content"><p><strong>総合運：</strong>不安の理由を占いや災いの兆しに結びつける必要はありません。負担を整理して、相談できる場所と自分のペースをつくる一年として楽しみましょう。</p><p><strong>仕事・学び：</strong>今すぐ必要な作業を一つだけ選ぶ。</p><p><strong>人間関係：</strong>気を遣いすぎる場面で断り方を考える。</p><p><strong>暮らし・金銭：</strong>予算・予定・備えを見直し、体調の心配は専門家に相談。</p><p><strong>季節の行動ヒント：</strong>年初は整理、春は手続きを一件、夏は助けを求め、秋冬は続けるものを選ぶ。</p><p class="minor">参拝の際は各神社の案内を優先し、無理なく行けるときに。参拝や購入で結果が保証されるものではありません。</p></div></details></div>
 <p><a href="/jinja-matching/#tool">無料の神社診断を使ってみる →</a></p>
+<p class="minor">ここは新規の無料ミニ運勢です。2026年の各願い別の振り返り・年末の問い、2027年のより詳しい読み物と参拝暦・ほかの占いの章をまとめた本編PDFは、下の500円セットでお読みいただけます。</p>
+</section>
+<script>
+(function(){
+ var select=document.getElementById('fortune-select'),show=document.getElementById('fortune-show'),status=document.getElementById('fortune-status');
+ if(!select||!show)return;
+ show.addEventListener('click',function(){
+  var target=document.getElementById('fortune-'+select.value);
+  if(!target)return;
+  document.querySelectorAll('.year-type').forEach(function(item){if(item!==target)item.open=false;});
+  target.open=true;
+  if(status)status.textContent=select.options[select.selectedIndex].textContent+'タイプの2027年運勢を表示しました。';
+  target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+  target.querySelector('summary').focus({preventScroll:true});
+ });
+ var initial=window.location.hash.slice(1);
+ if(initial.indexOf('fortune-')===0){var item=document.getElementById(initial);if(item&&item.classList.contains('year-type')){item.open=true;select.value=initial.slice(8);}}
+})();
+</script>
 <div class="cta" id="purchase">
 <h2 class="serif" style="margin-top:0">2026・2027 年越し占いセット</h2>
 <p class="feature-price">500円</p>
