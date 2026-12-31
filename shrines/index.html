@@ -563,6 +563,9 @@
 </main>
 <script>
 const q=document.querySelector('input'),links=document.querySelectorAll('nav a');
+const prefs=Array.from(document.querySelectorAll('section'),s=>s.querySelector('h2').textContent.slice(0,-3));
+const areas=new Map();
+prefs.forEach((p,i)=>{areas.set(p,i);if(p!=='北海道')areas.set(p.slice(0,-1),i);});
 q.parentElement.hidden=false;
 q.oninput=()=>{
  const terms=q.value.normalize('NFKC').trim().split(/\s+/);
@@ -570,7 +573,7 @@ q.oninput=()=>{
  document.querySelectorAll('section').forEach((s,i)=>{
   let n=0;
   s.querySelectorAll('article').forEach(a=>{
-   a.hidden=!terms.every(t=>a.textContent.normalize('NFKC').includes(t));
+   a.hidden=!terms.every(t=>areas.has(t)?areas.get(t)===i:a.textContent.normalize('NFKC').includes(t));
    if(!a.hidden)n++;
   });
   total+=n;
